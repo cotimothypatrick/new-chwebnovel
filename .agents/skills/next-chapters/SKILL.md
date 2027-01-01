@@ -84,8 +84,14 @@ After drafting all 3 chapters, audit every chapter silently against `AGENTS.md`:
    - Add or update ONLY facts explicitly shown on-page in the newly published chapters. Zero spoilers.
 5. **Clear `READER_NOTES.md`:**
    - If `READER_NOTES.md` had reader notes that were incorporated, clear it back to its empty template state.
-6. **Git Commit & Push:**
+6. **Git Commit & Merge to `main`:**
    - Do NOT create `chapters.json` (BookBird scans `chapters/` directly).
-   - Stage all changes, commit with a spoiler-free commit message (e.g., `Add Chapters X-Y`), and push to `main`.
+   - Stage all changes and commit with a spoiler-free commit message (e.g., `Add Chapters X-Y`).
+   - Direct pushes to `main` may be blocked (HTTP 403), so push via a branch and auto-merge PR:
+     1. `git checkout -b chapters-X-Y`
+     2. `git push -u origin chapters-X-Y`
+     3. `gh pr create --title "Add Chapters X-Y" --body "Publish Chapters X-Y." --base main --head chapters-X-Y`
+     4. `gh pr merge --merge --delete-branch`
+     5. `git checkout main && git pull origin main`
 7. **Final Reply (Spoiler Firewall):**
    - Output ONLY: `Chapters [X]–[Y] are live in `chapters/`.` (plus a 1-line confirmation if a note from `READER_NOTES.md` was incorporated).
