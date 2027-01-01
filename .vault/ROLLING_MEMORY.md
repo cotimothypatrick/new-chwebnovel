@@ -24,50 +24,50 @@
 
 ## Last 500 Words (Exact Handoff Tail)
 
-"Touch one hair on Doctor Shen, or one sheet of paper on that bench," a deep, resonant voice rolled down the hallway, "and I will personally call the municipal bureau to inspect every contract my second son has signed in the last five years."
+"If anyone dares to touch a single hair on Doctor Shen, or a single sheet of paper on that bench," a deep, steady voice rang out from the hallway, "I will personally call the municipal bureau and have them inspect every contract my second son has signed over the last five years."
 
-Everyone froze. Gu Zihao spun around, all blood draining from his face. "G-Grandfather?! How are you here?! Doctor Fang said your heart couldn't handle sitting upright!"
+Everyone in the laboratory froze on the spot. Gu Zihao spun around, and all the color drained from his face in an instant. "G-Grandfather?! How are you here?! Doctor Fang said your heart couldn't even handle sitting upright!"
 
-Elder Gu Chengde walked straight up to the bench in a crisp dark-gray Tang-style jacket, with no cane and no nurse—his steps firm and vigorous, flanked by Jinhai's Chief of Security, four uniformed guards, and Secretary Lin Yue.
+Elder Gu Chengde walked straight up to the lab bench. He was wearing a neat dark-gray Tang-style jacket, carrying no cane and leaning on no nurse. His steps were firm and vigorous, and behind him walked Jinhai's Chief of Security, four uniformed guards, and Secretary Lin Yue.
 
-Elder Gu walked past his trembling grandson, stopped before Shen Yan, and inclined his head with unmistakable public respect.
+Elder Gu walked right past his trembling grandson, stopped in front of Shen Yan, and bowed his head slightly in clear, public respect.
 
-"Doctor Shen," Elder Gu said warmly, "eight hours of sleep and two bowls of porridge, as ordered. Forgive my grandson for wasting your morning."
+"Doctor Shen," Elder Gu said with a warm smile, "I got eight full hours of sleep and ate two bowls of porridge, just as you instructed. Please forgive my grandson for wasting your morning."
 
-"Don't stand too long on your second day, Elder," Shen Yan replied calmly. "And don't let noisy people ruin your appetite."
+"You shouldn't stand for too long on your second day, Elder," Shen Yan replied calmly. "And don't let noisy people spoil your appetite."
 
-Elder Gu let out a short laugh, then turned razor-clear eyes on Zhou Mingyuan and Doctor Lind. "Vice President Zhou, I am still Chairman of Jinhai Pharmaceutical, and I still hold the controlling vote. Nobody authorized an audit, and our production lines are not for sale—not at thirty cents on the dollar, and not at three hundred."
+Elder Gu let out a short laugh, then turned a cold, steady gaze onto Zhou Mingyuan and Doctor Lind. "Vice President Zhou, I am still the Chairman of Jinhai Pharmaceutical, and I still hold the controlling vote. Nobody authorized any audit here, and our production lines are not for sale. We wouldn't sell them at thirty percent of their value, and we wouldn't sell them at three times their price either."
 
-He raised one hand to the Chief of Security. "Escort Vice President Zhou, Doctor Lind, and Mister Gu Zihao out of the R&D wing. Cancel Gu Zihao's sixteenth-floor access immediately. If anyone enters without my or President Gu's signature again, call the police."
+He raised one hand and signaled to the Chief of Security. "Escort Vice President Zhou, Doctor Lind, and Mister Gu Zihao out of the R&D wing right now. Cancel Gu Zihao's sixteenth-floor access immediately. If anyone walks in here again without my signature or President Gu's signature, call the police directly."
 
-"Grandfather, my father scheduled the emergency shareholder meeting for tomorrow morning!" Gu Zihao shouted as the guards closed in. "Four directors are backing him!"
+"Grandfather, my father already scheduled the emergency shareholder meeting for tomorrow morning!" Gu Zihao shouted as the guards stepped forward around him. "Four directors are backing him!"
 
-"Tell him not to cancel," Elder Gu said calmly. "I will chair it myself at nine sharp."
+"Tell him not to cancel it," Elder Gu said calmly. "I will chair the meeting myself at nine o'clock sharp."
 
-Doctor Lind snapped his briefcase shut without looking back. Zhou Mingyuan paused at the doors with a venomous smile. "Enjoy your pride while you can, Chairman Gu. At three o'clock we sign your three northern distributors at Haizhou Grand Hotel before the entire financial press. Tomorrow morning, when your banks see your frozen credit, you'll beg us to buy those lines!"
+Doctor Lind hastily snapped his briefcase shut and hurried out without looking back. Zhou Mingyuan paused at the doorway and let out a cold sneer. "You can enjoy your pride while it lasts, Chairman Gu. At three o'clock this afternoon, we will sign your three northern distributors at Haizhou Grand Hotel right in front of the entire financial press. Tomorrow morning, when the banks see your frozen credit, you'll be begging us to buy those lines!"
 
 ---
 
-Twenty minutes later, back on the twenty-second floor, Elder Gu sat in the armchair sipping warm boiled water while Gu Qinghuan stood by her desk in the midday sun, her ivory blouse and short charcoal flared skirt crisp and composed, the sheer smoky sheen of her pantyhose catching the light above her black pointed heels.
+Twenty minutes later, back on the twenty-second floor, Elder Gu sat comfortably in the armchair drinking warm boiled water. Gu Qinghuan stood beside her desk in the midday sun, looking composed in her ivory blouse and short charcoal flared skirt, with sheer smoky pantyhose and black pointed heels.
 
-Old Engineer Song knocked and hurried in clutching a warm sheaf of printed assay charts.
+Old Engineer Song knocked on the door and hurried inside, clutching a warm stack of printed assay charts.
 
-"Chairman! President Gu!" Song's voice shook with excitement as he laid the printouts on the walnut desk. "I finished the simulated mucosal-absorption and hepatoprotective comparison against Kessler GastriPro! Look at Line Four—Doctor Shen's Qinglan Meridian-Soothing Granules achieved an active mucosal-repair and absorption rate **four times faster** than Kessler GastriPro! Zero synthetic solvents, zero liver-enzyme elevation, and our cost comes to three yuan and sixty cents per box—**one-twelfth** of Kessler's manufacturing cost!"
+"Chairman! President Gu!" Old Song's voice shook with excitement as he spread the printouts across the walnut desk. "I just finished the simulated mucosal-absorption and hepatoprotective comparison against Kessler GastriPro! Look at Line Four. Doctor Shen's Qinglan Meridian-Soothing Granules achieved an active mucosal-repair and absorption rate **four times faster** than Kessler GastriPro! There are zero synthetic solvents and zero liver-enzyme elevation, and our cost comes out to only three yuan and sixty cents per box, which is **one-twelfth** of Kessler's manufacturing cost!"
 
-Gu Qinghuan's breath caught. She looked at Shen Yan, who sat quietly on the sofa sipping green tea as if the report were a grocery bill.
+Gu Qinghuan drew in a sharp breath. She turned to look at Shen Yan, who was sitting quietly on the sofa drinking green tea as casually as if the lab report were just a grocery receipt.
 
 "Old Song, how fast can we register this under the expedited traditional-granule track and start pilot production?" Elder Gu asked, his eyes bright.
 
-"Forty-eight hours, Chairman! The spray-drying granulators in Plant Two are ready—we just need fifty tons of Grade-A raw herbs delivered to the receiving dock!"
+"Forty-eight hours, Chairman! The spray-drying granulators in Plant Two are already ready to go. All we need is fifty tons of Grade-A raw herbs delivered to the receiving dock!"
 
-Elder Gu turned decisively to Shen Yan. "Doctor Shen, Qinghuan told me your terms. Fifty-one percent controlling equity in the new core operating subsidiary—Qinglan Pharmaceutical—held through a private nominee trust with no public listing of your name, and Qinghuan as sole public President and CEO. My lawyer is drafting the papers now. I will sign before dinner."
+Elder Gu turned decisively toward Shen Yan. "Doctor Shen, Qinghuan has already told me your terms. You will hold fifty-one percent controlling equity in the new core operating subsidiary, Qinglan Pharmaceutical, through a private nominee trust with no public listing of your name, and Qinghuan will serve as the sole public President and CEO. My lawyer is drafting the papers right now, and I will sign them before dinner."
 
-A rare, radiant smile broke across Gu Qinghuan's face. She reached for the desk phone to call Procurement—just as her private cell phone vibrated sharply on the desk.
+A rare, bright smile appeared on Gu Qinghuan's face. She reached for the desk phone to call Procurement, but at that exact moment her private cell phone began vibrating on the desk.
 
-Jinhai's CFO, Director Ma. Gu Qinghuan tapped speaker. "Director Ma, release thirty million from our working capital line to Procurement immediately—we are ordering fifty tons of herbal stock."
+It was Jinhai's CFO, Director Ma. Gu Qinghuan tapped speakerphone and spoke briskly. "Director Ma, release thirty million from our working capital line to Procurement right away. We are ordering fifty tons of herbal stock."
 
-On the line, Director Ma's voice came through shaky and breathless. "President Gu... we can't release a single yuan! Ten minutes ago, Haizhou Commercial Bank issued an emergency freeze on our entire one-hundred-and-fifty-million-yuan revolving credit line!"
+On the other end of the line, Director Ma's voice came through shaky and breathless. "President Gu, we can't release a single yuan! Ten minutes ago, Haizhou Commercial Bank issued an emergency freeze on our entire one-hundred-and-fifty-million-yuan revolving credit line!"
 
-Gu Qinghuan's smile vanished. "On what grounds?"
+Gu Qinghuan's smile vanished completely. "What grounds did they give?"
 
-"A joint collateral-risk warning filed twenty minutes ago—signed by Vice Chairman Gu Zhengming and Director Kong Dechang of Donghai Property!" Director Ma gasped. "Because Donghai's coastal warehouses hold forty percent of our pledged inventory, Kong Dechang formally terminated our storage collateral guarantee! Without one hundred and fifty million yuan before tomorrow's opening bell, we can't buy a single ton of herbs, we can't make Friday's payroll, and the banks will declare technical default before the shareholder meeting even starts!"
+"It was a joint collateral-risk warning filed twenty minutes ago, signed by Vice Chairman Gu Zhengming and Director Kong Dechang of Donghai Property!" Director Ma gasped. "Because Donghai's coastal warehouses hold forty percent of our pledged inventory, Kong Dechang formally terminated our storage collateral guarantee! If we don't come up with one hundred and fifty million yuan before tomorrow's opening bell, we won't be able to buy a single ton of herbs, we won't be able to make Friday's payroll, and the banks will declare technical default before the shareholder meeting even starts!"
