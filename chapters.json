@@ -19,5 +19,26 @@
     "file": "chapters/ch_003.md",
     "word_count": 1878,
     "date": "2027-01-01"
+  },
+  {
+    "id": 4,
+    "title": "A Cold Drip on a Dying Fire",
+    "file": "chapters/ch_004.md",
+    "word_count": 1993,
+    "date": "2027-01-01"
+  },
+  {
+    "id": 5,
+    "title": "Cliff Ginseng Doesn't Grow in Wholesale Sacks",
+    "file": "chapters/ch_005.md",
+    "word_count": 1709,
+    "date": "2027-01-01"
+  },
+  {
+    "id": 6,
+    "title": "Four Floors Above the Bay",
+    "file": "chapters/ch_006.md",
+    "word_count": 1827,
+    "date": "2027-01-01"
   }
 ]
