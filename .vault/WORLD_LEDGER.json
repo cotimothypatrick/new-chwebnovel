@@ -2,14 +2,14 @@
   "meta": {
     "working_title": "The Old-City Clinic Heir",
     "setting": "Haizhou (prosperous coastal second-tier Chinese city)",
-    "current_chapter": 9,
+    "current_chapter": 12,
     "active_arc": "Arc 1: Salt Mist and Silver Needles (Ch. 1-20)",
     "home_city_lock_until": 120,
-    "domestic_chapters": 9,
+    "domestic_chapters": 12,
     "overseas_chapters": 0,
     "chapters_since_heroine": 0,
-    "last_glue_scene_chapter": 8,
-    "confrontations_since_glue": 1
+    "last_glue_scene_chapter": 11,
+    "confrontations_since_glue": 0
   },
   "protagonist": {
     "name": "Shen Yan",
@@ -27,7 +27,8 @@
       "Remaining cash from Gu Qinghuan + 30-yuan house-call transfer (Ch. 5)",
       "Late master's refinement tools cleaned and laid out at Qinghe Clinic (brass mortar, clay brazier, porcelain dishes)",
       "Plain cedar box containing 90-year outer-island iron-skin wild sea-cliff ginseng + walnut-sized drift-grade aged gray ambergris (secured Ch. 9)",
-      "Supporting pill-base herbs from Old Qiu via Ah-Liang (licorice, aged tangerine peel, poria, white atractylodes; Ch. 8)"
+      "Supporting pill-base herbs from Old Qiu via Ah-Liang (licorice, aged tangerine peel, poria, white atractylodes; Ch. 8)",
+      "Spring-Marrow Pill: 1 whole + 3 quarters (after Ch.12)"
     ],
     "iceberg_tiers": {
       "layer_0": {
@@ -104,10 +105,10 @@
       "title": "President, Jinhai Pharmaceutical Group",
       "domain": "Pharmaceuticals, clinical R&D, herbal supply chains, corporate boardrooms",
       "personality": "Icy, sharp, calculating, fiercely protective of her dying grandfather Elder Gu Chengde",
-      "status": "crisis_stabilized_visiting_clinic_openly",
-      "trust_level": 55,
-      "intimacy_stage": "guarded_trust_deepening (visited Qinghe Clinic alone; opened up about late parents; gave private Jinhai lab access)",
-      "last_appearance_chapter": 8
+      "status": "deeply_grateful_emotional_breakthrough_ch12",
+      "trust_level": 70,
+      "intimacy_stage": "warm_trust (stood vigil during refinement ch11; took his sleeve and wept with gratitude ch12; invited him to use her first name)",
+      "last_appearance_chapter": 12
     },
     "bai_ningxue": {
       "name": "Bai Ningxue",
@@ -117,9 +118,9 @@
       "domain": "Ultra-exclusive tiered private dining (Bronze/Silver/Gold/Diamond rooms), high-society intelligence, VIP security, gray-world arbitration",
       "personality": "Poised, glamorous, observant, razor-witted, quietly generous toward Qingshui Orphanage",
       "status": "active_co_leading_dock_and_intel_against_kong",
-      "trust_level": 52,
-      "intimacy_stage": "trusted_partners_warming (witnessed uncle breathe cleanly; co-led Warehouse 4 raid; tracking Iron-Hand Qin in real time)",
-      "last_appearance_chapter": 9
+      "trust_level": 58,
+      "intimacy_stage": "trusted_partners_warming (co-led cordon vs Iron-Hand Qin ch10)",
+      "last_appearance_chapter": 10
     },
     "pei_zhiyao": {
       "name": "Pei Zhiyao",
@@ -144,7 +145,7 @@
         "Dr. Fang Bowen (attending physician)"
       ],
       "stage": 2,
-      "current_status": "Stage 2 complete (Ch. 4-5): Elder Gu postponed board vote 60 days; Gu Zhengming & Gu Zihao absent from Jinhai HQ as board directors distance themselves (Ch. 8). Stage 3 (Kessler-Huadong alliance, stock dumping) pending per Mini-Arc 1C.",
+      "current_status": "Stage 3 begun (Ch.12): three largest northern distributors terminated Jinhai on identical letterhead with Gu Zhengming office seal; Kessler (Asia regional director) landed in Haizhou; Kong Dechang-Gu Zihao breakfast alliance (Ch.10).",
       "resolved": false
     },
     {
@@ -157,7 +158,7 @@
         "Qin Wu / Iron-Hand Qin (Shengzhou underground enforcer hired for 2M RMB)"
       ],
       "stage": 3,
-      "current_status": "Stage 3 active (Ch. 7-9): Mr. Zhuo walked out on Kong Haoran (Ch. 7); Donghai Property scraped off Sycamore Lane notice at dawn under Master Bai's word (Ch. 8). Kong retaliated via Deputy Director Kong / Chief Cao's suspension notice (countered by Dr. Han Mingyuan's endorsement, Ch. 8-9) and hired Iron-Hand Qin from Shengzhou for 2M RMB; Qin's gray van is parked at the mouth of Old Salt Street outside Qinghe Clinic (Ch. 9 cliffhanger).",
+      "current_status": "Stage 3 climax (Ch.10): Iron-Hand Qin beaten in 4-5 seconds outside Qinghe Clinic; Kong Haoran's instructions recorded and sent to Master Bai and Director Kong Dechang; Health Bureau suspension voided by Dr. Han letter. Director Kong secretly meets Gu Zihao at Lanwan Hotel (alliance forming). Formal restitution to Master Bai pending.",
       "resolved": false
     }
   ],
@@ -205,7 +206,7 @@
         "name": "Elder Gu Chengde",
         "role": "Founder & Chairman, Jinhai Pharmaceutical Group",
         "value": "Haizhou corporate elder, pharmaceutical manufacturing & distribution backbone",
-        "status": "loyal_patient_awaiting_spring_marrow_quarter_pill; slept 6 hours straight (Ch. 8)"
+        "status": "cured_quarter_pill_ch12_loyal"
       },
       {
         "name": "Dr. Han Mingyuan",
@@ -218,6 +219,14 @@
         "role": "Haizhou Underground Patriarch & Tidewater Pavilion Backer",
         "value": "Dock access (Warehouse 4 opened), VIP security, gray-world arbitration, Sycamore Lane permanently protected",
         "status": "active_ally_awaiting_spring_marrow_half_pill; surface lung clot cleared Ch. 7"
+      }
+    ],
+    "street_nodes": [
+      {
+        "name": "Lu Jian",
+        "role": "Bai Ningxue's Tidewater intelligence chief",
+        "value": "Street surveillance and recordings",
+        "status": "active"
       }
     ]
   },
@@ -270,16 +279,23 @@
       {
         "name": "Spring-Marrow Pill",
         "grade": "Tier-1 Hand-Refined Elixir",
-        "inventory": 0,
+        "inventory": "1 whole pill + 3 quarter-pill portions (2 pills refined Ch.11; one quarter used Ch.12)",
         "unit": "whole pills (normally split into quarter/half doses)",
         "effect": "Repairs severe chronic organ necrosis or shattered internal martial meridians; quarter-pill saves a dying patriarch or heals a crippled martial master.",
-        "dispensed_to": [],
+        "dispensed_to": [
+          {
+            "chapter": 12,
+            "recipient": "Elder Gu Chengde",
+            "dose": "1/4 pill",
+            "outcome": "Heart-meridian cold stagnation cleared; heart sounds warm; 8h sleep, 3 days rice porridge prescribed"
+          }
+        ],
         "required_ingredients": [
           "Wild sea-cliff ginseng (90-year outer-island iron-skin root — SECURED Ch. 9 from South Dock Warehouse 4)",
           "Aged gray ambergris (walnut-sized drift-grade lump — SECURED Ch. 9 from South Dock Warehouse 4)",
           "Supporting herbs (licorice, aged tangerine peel, poria, white atractylodes — SECURED Ch. 8 via Old Qiu / Ah-Liang)"
         ],
-        "status": "all_ingredients_secured_ch9; refinement_planned_ch11"
+        "status": "refined_ch11; elder_gu_dosed_ch12; master_bai_dose_pending"
       }
     ],
     "tier_2_mid_long_game": [
@@ -296,7 +312,7 @@
   "cooldowns": {
     "venues": {
       "Old Wharf Wet Market & Old Salt Street": {
-        "last_used_chapter": 2,
+        "last_used_chapter": 12,
         "cooldown_chapters": 15
       },
       "Qingshui Orphanage": {
@@ -324,7 +340,7 @@
         "cooldown_chapters": 15
       },
       "Qinghe Clinic (home base — glue only, exempt)": {
-        "last_used_chapter": 8,
+        "last_used_chapter": 12,
         "cooldown_chapters": 0
       }
     },
@@ -367,6 +383,18 @@
       },
       "bonded_warehouse_fake_herb_exposure": {
         "last_used_chapter": 9,
+        "cooldown_chapters": 15
+      },
+      "martial_enforcer_neutralized_by_meridian_seal": {
+        "last_used_chapter": 10,
+        "cooldown_chapters": 15
+      },
+      "official_suspension_voided_by_retired_authority": {
+        "last_used_chapter": 10,
+        "cooldown_chapters": 15
+      },
+      "market_crowd_witnesses_tycoon_in_slippers": {
+        "last_used_chapter": 12,
         "cooldown_chapters": 15
       }
     }
