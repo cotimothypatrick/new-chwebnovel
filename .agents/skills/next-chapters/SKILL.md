@@ -30,6 +30,7 @@ Execute this 4-stage pipeline **silently** whenever the user invokes `/next-chap
    - **Pacing Check:** Include at least 1 grounded slice-of-life "glue" scene between every 2 confrontations; respect 3-stage slow-burn rivalries.
    - **Snowball & Elixir Check:** Ensure every 15–25 chapter major arc advances at least one `business_empire` / `network_nodes` milestone or `elixir_ledger` milestone alongside the heroine and rivalry plots.
    - **Reader Nudge Check:** If `READER_NOTES.md` has non-empty content, weave it organically into the active or upcoming mini-arc without breaking continuity or acknowledging it explicitly in prose.
+   - **Styling & Wardrobe Check:** Include concrete skirt/dress (short or flared), hosiery (sheer stockings/pantyhose), and heel details in most heroine and prominent female cast appearances by default across everyday and formal urban scenes (only dialing back for rare practical exceptions like active workouts, surgeries, or explicit mud/rain survival beats).
    - **Cliffhanger Check:** Assign each of the 3 chapters a sharp, immediate inflection-point ending.
 
 ---
@@ -65,7 +66,8 @@ After drafting all 3 chapters, audit every chapter silently against `AGENTS.md`:
    - Confirm no >3 consecutive chapters without meaningful heroine presence.
    - Confirm sharp inflection-point endings on every chapter (no flat fade-outs).
    - Confirm smooth handoff between consecutive chapters.
-6. **Auto-Rewrite:** If any chapter or scene fails any check, silently rewrite it in place and re-verify before moving to Stage 4.
+6. **Styling & Gaze Check:** Flag overly sterile or unobserved heroine outfits across multi-chapter stretches (ensure legs, sheer stockings/pantyhose, high heels, and short or flared skirts/dresses appear frequently as natural urban wardrobe details where appropriate), while still catching repetitive phrasing.
+7. **Auto-Rewrite:** If any chapter or scene fails any check, silently rewrite it in place and re-verify before moving to Stage 4.
 
 ---
 
