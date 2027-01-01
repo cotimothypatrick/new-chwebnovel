@@ -21,23 +21,26 @@
 * **Lin Yue** — Gu Qinghuan's secretary.
 * **Kong Haoran** — Young Master of the Kong family behind Donghai Property. Tried to humiliate Shen Yan in Tidewater Pavilion's forecourt and lost face before his guest.
 * **Mr. Zhuo** — Investor from the provincial capital, hosted by Kong Haoran at Tidewater Pavilion.
-* **Master Bai Zhenhai** — Haizhou's feared underworld patriarch and Bai Ningxue's uncle. Received Shen Yan in the Diamond Room and poured his tea himself. Shen Yan diagnosed him with an old, worsening left-lung wound and gave him under two years without proper treatment.
-* **Old Qiu** — Veteran herb dealer at Nanqiao Dried-Goods Market who explained where real wild cliff ginseng and ambergris come from.
+* **Master Bai Zhenhai** — Haizhou's feared underworld patriarch and Bai Ningxue's uncle. Confirmed his left-lung wound came from a Pier Seven rebar ambush eleven years ago in nine-degree harbor water. Agreed to protect Sycamore Lane permanently and open South Dock Warehouse Four in exchange for a refined pill; Shen Yan's three-needle session cleared a dark surface clot, letting him breathe cleanly for the first time in three years.
+* **Old Qiu** — Veteran herb dealer at Nanqiao Dried-Goods Market who accompanied Shen Yan and Bai Ningxue to South Dock Warehouse Four and authenticated the genuine 90-year wild sea-cliff ginseng and drift ambergris after Shen Yan exposed Manager Cai's fakes.
 * **Big Wang** — South Dock porter whose elbow Shen Yan reset.
+* **Section Chief Cao** — Official from the Old South District Health and Market Supervision Bureau acting under Deputy Director Kong's office who served Qinghe Clinic a temporary suspension notice.
+* **Manager Cai** — Warehouse keeper at South Dock Bonded Warehouse No. 4 caught trying to pass off grafted ginseng and paraffin-cut ambergris before Bai Ningxue forced him to open the inner iron safe.
+* **Qin Wu ("Iron-Hand Qin")** — Enforcer from Shengzhou's underground boxing circuit hired by Kong Haoran for two million yuan; his gray Shengzhou van was spotted parked at the mouth of Old Salt Street.
 
 ## Locations & Factions
 
 * **Haizhou** — Prosperous coastal city where the story takes place.
 * **Qinghe Clinic (Old Salt Street / Old Wharf Wet Market)** — Shen Yan's cramped, cash-only bone-setting and herbal shop in Haizhou's Old South District.
-* **Qingshui Orphanage (Sycamore Lane)** — Old-city orphanage targeted by Donghai Property's waterfront redevelopment plans, quietly supported by Tidewater Pavilion's charity ledger.
-* **Jinhai Pharmaceutical Group** — Major Haizhou listed pharmaceutical enterprise founded by Elder Gu Chengde and currently led by Gu Qinghuan.
+* **Qingshui Orphanage (Sycamore Lane)** — Old-city orphanage targeted by Donghai Property's waterfront redevelopment plans, quietly supported by Tidewater Pavilion's charity ledger. Donghai Property men peeled off the forged relocation notice at dawn following Master Bai's word.
+* **Jinhai Pharmaceutical Group** — Major Haizhou listed pharmaceutical enterprise founded by Elder Gu Chengde and currently led by Gu Qinghuan, whose parents died in a coastal expressway accident when she was seventeen.
 * **Cloudpeak Sanatorium** — High-end private medical facility on Mount Yunding above Haizhou where Elder Gu is recovering.
 * **Tidewater Pavilion** — Haizhou's ultra-exclusive tiered private dining establishment on the Lanwan Bay headland: Bronze rooms (ground floor), Silver (second), invitation-only Gold (third), and a single Diamond Room (fourth) reserved for Master Bai. Managed by Bai Ningxue.
 * **Nanqiao Dried-Goods Market** — Four-story wholesale dried-goods and herb market near the old railway bridge.
-* **South Dock** — Haizhou's dock district; its bonded warehouses handle rare wild herbs and ambergris arriving by fishing boat, and nothing moves there without the Bai family's nod.
+* **South Dock (Bonded Warehouse No. 4)** — Haizhou's dock district; its bonded warehouses handle rare wild herbs and ambergris arriving by fishing boat under the Bai family's control.
 * **Donghai Property** — Local development firm run by Director Kong and Young Master Kong Haoran, attempting to clear the Sycamore Lane block.
 
 ## Medicine & Remedies
 
 * **Amber Meridian Powder** — Pale golden-amber herbal powder hand-ground by Shen Yan over a clay brazier; a single pinch paired with three silver needles pulled Elder Gu out of acute cardiac-meridian arrest.
-* **Wild Sea-Cliff Ginseng & Aged Ambergris** — Rare ingredients Shen Yan needs to refine a pill for Elder Gu; not obtainable through ordinary wholesale channels.
+* **Wild Sea-Cliff Ginseng & Aged Ambergris** — Genuine 90-year outer-island iron-skin sea-cliff ginseng and drift-grade gray ambergris secured by Shen Yan from South Dock Bonded Warehouse No. 4 to refine his healing pill for Elder Gu and Master Bai.
