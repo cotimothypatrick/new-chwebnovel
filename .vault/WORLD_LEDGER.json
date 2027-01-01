@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "working_title": "The Old-City Clinic Heir",
+    "setting": "Haizhou (prosperous coastal second-tier Chinese city)",
+    "current_chapter": 3,
+    "active_arc": "Arc 1: Salt Mist and Silver Needles (Ch. 1-20)",
+    "home_city_lock_until": 120,
+    "domestic_chapters": 3,
+    "overseas_chapters": 0,
+    "chapters_since_heroine": 0,
+    "last_glue_scene_chapter": 3,
+    "confrontations_since_glue": 1
+  },
+  "protagonist": {
+    "name": "Shen Yan",
+    "age": 25,
+    "public_mask": "Penniless, quiet young bone-setter and herbalist running cash-only Qinghe Clinic on Old Salt Street beside Old Wharf Wet Market.",
+    "keepsake": {
+      "name": "Warm-Jade Medallion",
+      "origin": "Left by late mother Jiang Wan (vanished Jiangnan/Yunnan medical-alchemical lineage)",
+      "status": "Awakened three months prior via hairline crack; Nine-Spring Medical Canon & Tide-Breath Internal Method active"
+    },
+    "items_held": [
+      "Gu Qinghuan's private matte-white phone card (left beside biscuit tin at Qinghe Clinic)",
+      "Tidewater Pavilion matte-black Gold Room pass (given by Bai Ningxue in Ch. 3)",
+      "300 yuan cash from Gu Qinghuan (partial spent on sesame cakes for Qingshui Orphanage)"
+    ],
+    "iceberg_tiers": {
+      "layer_0": {
+        "label": "Old-City Clinic Doctor",
+        "status": "public",
+        "known_by": ["Old Wharf Market locals", "Qingshui Orphanage", "Gu family", "Dr. Wei Changqing", "Scarface Mao", "Bai Ningxue"]
+      },
+      "layer_1": {
+        "label": "Esoteric Master (Pulse-Reading, Golden-Needle Medicine, Alchemy, Internal Martial Arts)",
+        "window": "Ch. 1-100",
+        "status": "emerging_gradually",
+        "known_by": [
+          "Gu Qinghuan (partial — witnessed emergency needlework & impossible symptom diagnosis)",
+          "Elder Gu Chengde (partial — felt genuine pericardial warmth from needles & powder)",
+          "Bai Ningxue (partial — spotted clean clavicle meridian-sealing tap)"
+        ]
+      },
+      "layer_2": {
+        "label": "Secret Owner of Canglan Holdings & Exiled Heir of the Beijing Shen Clan",
+        "window": "Ch. 101-250+",
+        "status": "strictly_sealed",
+        "known_by": ["Tang Boxun (off-screen steward)"]
+      }
+    }
+  },
+  "secrets": [
+    {
+      "id": "beijing_shen_exile",
+      "summary": "Shen Yan is the surviving son of Shen Jingzhou and Jiang Wan of the Beijing Shen Clan, hidden in Haizhou at age seven after their staged coastal highway murder.",
+      "revealed_on_page": false,
+      "unlock_window": "Ch. 101+"
+    },
+    {
+      "id": "canglan_holdings_ownership",
+      "summary": "Shadow steward Tang Boxun quietly built Canglan Holdings (120B RMB Haizhou commercial & port-logistics giant) in trust for Shen Yan.",
+      "revealed_on_page": false,
+      "unlock_window": "Private handoff late Arc 1/Arc 2; public reveal strictly Ch. 101+"
+    },
+    {
+      "id": "master_bai_lung_injury",
+      "summary": "Haizhou underworld patriarch Bai Zhenhai suffers from a decade-old shattered lung-meridian sustained in a dockside ambush; he has fewer than two years left without esoteric intervention.",
+      "revealed_on_page": false,
+      "unlock_window": "Arc 1 (Ch. 6-13)"
+    },
+    {
+      "id": "pei_zhiyao_search",
+      "summary": "Beijing Pei Clan heiress Pei Zhiyao became China's top scandal-free singer/actress solely to broadcast her presence so her missing childhood betrothed Shen Yan will find her.",
+      "revealed_on_page": false,
+      "unlock_window": "Ch. 90-120"
+    }
+  ],
+  "heroines": {
+    "gu_qinghuan": {
+      "name": "Gu Qinghuan",
+      "age": 26,
+      "role": "Local Pillar 1 — Pharmaceutical Heiress",
+      "title": "President, Jinhai Pharmaceutical Group",
+      "domain": "Pharmaceuticals, clinical R&D, herbal supply chains, corporate boardrooms",
+      "personality": "Icy, sharp, calculating, fiercely protective of her dying grandfather Elder Gu Chengde",
+      "status": "active_crisis_at_cloudpeak",
+      "trust_level": 25,
+      "intimacy_stage": "guarded_respect",
+      "last_appearance_chapter": 3
+    },
+    "bai_ningxue": {
+      "name": "Bai Ningxue",
+      "age": 25,
+      "role": "Local Pillar 2 — Hospitality/Underworld Niece",
+      "title": "General Manager, Tidewater Pavilion",
+      "domain": "Ultra-exclusive tiered private dining (Bronze/Silver/Gold/Diamond rooms), high-society intelligence, VIP security, gray-world arbitration",
+      "personality": "Poised, glamorous, observant, razor-witted, quietly generous toward Qingshui Orphanage",
+      "status": "active_invited_to_tidewater",
+      "trust_level": 20,
+      "intimacy_stage": "intrigued_allies",
+      "last_appearance_chapter": 3
+    },
+    "pei_zhiyao": {
+      "name": "Pei Zhiyao",
+      "age": 24,
+      "role": "Destiny Anchor — Beijing Childhood Betrothed",
+      "title": "Heir of the Beijing Pei Clan; National Singer & Actress",
+      "domain": "Beijing apex clan circles, national entertainment & media",
+      "personality": "Graceful, steadfast, zero scandals, holds undisputed First Lady emotional gravity",
+      "status": "unintroduced_locked_until_ch90",
+      "trust_level": 100,
+      "intimacy_stage": "childhood_betrothed_separated",
+      "last_appearance_chapter": 0
+    }
+  },
+  "grudges_and_rivalries": [
+    {
+      "id": "gu_boardroom_and_dr_wei",
+      "rivals": ["Gu Zihao (cousin)", "Gu Zhengming (uncle)", "Dr. Wei Changqing (Shengzhou celebrity TCM specialist)", "Dr. Fang Bowen (attending physician)"],
+      "stage": 1,
+      "current_status": "Stage 1 face-check suffered on Old Salt Street when Elder Gu woke and stopped Dr. Wei. Now launching Stage 2 trap at Cloudpeak Sanatorium—claiming Shen Yan's powder poisoned Elder Gu and threatening police intervention within 30 minutes.",
+      "resolved": false
+    },
+    {
+      "id": "kong_orphanage_landgrab",
+      "rivals": ["Scarface Mao (Donghai Property enforcer)", "Kong Haoran (Young Master of Haizhou second-tier Kong family)", "Director Kong Dechang"],
+      "stage": 1,
+      "current_status": "Stage 1 proxy clash: Shen Yan dislocated Mao's wrist and sealed a thug's shoulder meridian; Bai Ningxue exposed Mao's false Master Bai bluff and sent Donghai Property fleeing. Kong Haoran has not yet appeared personally (Stage 2 pending).",
+      "resolved": false
+    }
+  ],
+  "network_nodes": {
+    "grounded_allies": [
+      {
+        "name": "Auntie Mei (Mei Lan)",
+        "role": "Director of Qingshui Orphanage",
+        "value": "Emotional anchor; old-city community heart; organic link to Bai Ningxue's quiet charity",
+        "status": "active"
+      },
+      {
+        "name": "Old Zhou",
+        "role": "Old Wharf Wet Market fishmonger",
+        "value": "Street eyes and ears along Old Salt Street",
+        "status": "active"
+      },
+      {
+        "name": "Ah-Liang (Chen Liang)",
+        "role": "Orphanage younger brother & dried-herb market runner",
+        "value": "Low-level medicinal herb sourcing & street intelligence",
+        "status": "active"
+      }
+    ],
+    "elite_nodes": [
+      {
+        "name": "Elder Gu Chengde",
+        "role": "Founder & Chairman, Jinhai Pharmaceutical Group",
+        "value": "Haizhou corporate elder, pharmaceutical manufacturing & distribution backbone",
+        "status": "warmly_disposed_in_crisis"
+      },
+      {
+        "name": "Dr. Han Mingyuan",
+        "role": "Retired Head of Traditional Medicine, Haizhou First Hospital",
+        "value": "Medical-circle credibility and provincial regulatory endorsement",
+        "status": "unintroduced_next_ch4"
+      },
+      {
+        "name": "Master Bai Zhenhai",
+        "role": "Haizhou Underground Patriarch & Tidewater Pavilion Backer",
+        "value": "Dock access, VIP security, gray-world arbitration, rare wild-herb channels",
+        "status": "invitation_extended_via_bai_ningxue"
+      }
+    ]
+  },
+  "business_empire": {
+    "hidden_pillar": {
+      "entity": "Canglan Holdings",
+      "valuation_rmb": "120,000,000,000",
+      "steward": "Tang Boxun (Old Tang)",
+      "public_link_to_protagonist": "none (strictly sealed until Ch. 101+)",
+      "private_handoff_status": "pending"
+    },
+    "active_ventures": [
+      {
+        "entity": "Jinhai Pharmaceutical Group (Target Restructuring Partner)",
+        "ceo": "Gu Qinghuan",
+        "protagonist_stake": "0% (planned equity-for-formula deal in Arc 1 Ch. 14-20)",
+        "flagship_product_planned": "Qinglan Meridian-Soothing Granules (low-cost, rapid-acting digestive & liver-restorative traditional formula aimed at blindsiding arrogant rival pharma giants)",
+        "status": "board_succession_crisis"
+      }
+    ],
+    "future_domains": ["Coastal Port Logistics", "Luxury Wellness Sanatorium", "Private Hospitality & Auction House"]
+  },
+  "elixir_ledger": {
+    "tier_1_early_game": [
+      {
+        "name": "Amber Meridian Powder",
+        "grade": "Fragmentary / Low-Grade Hand-Ground Alchemical Powder",
+        "inventory": "2 sealed vials + 1 opened vial (approx. 2 pinches remaining)",
+        "unit": "porcelain vials",
+        "effect": "Rapidly dissolves acute cold-stagnation clots and stabilizes failing organ meridians for 24-48 hours.",
+        "dispensed_to": [
+          {
+            "chapter": 1,
+            "recipient": "Elder Gu Chengde",
+            "dose": "1 pinch (fractional)",
+            "outcome": "Pulled out of acute cardiac-meridian arrest on Old Salt Street"
+          }
+        ]
+      },
+      {
+        "name": "Spring-Marrow Pill",
+        "grade": "Tier-1 Hand-Refined Elixir",
+        "inventory": 0,
+        "unit": "whole pills (normally split into quarter/half doses)",
+        "effect": "Repairs severe chronic organ necrosis or shattered internal martial meridians; quarter-pill saves a dying patriarch or heals a crippled martial master.",
+        "dispensed_to": []
+      }
+    ],
+    "tier_2_mid_long_game": [
+      {
+        "name": "Cinnabar Longevity Elixir",
+        "grade": "Tier-2 Apex Age-Reversing Elixir (LOCKED UNTIL CH. 120+)",
+        "inventory": 0,
+        "unit": "whole pills",
+        "effect": "Reverses 10-20 years of biological aging and extends natural lifespan; centerpiece of the invitation-only Haizhou Elixir Auction at Tidewater Pavilion with mandatory on-the-spot consumption.",
+        "dispensed_to": []
+      }
+    ]
+  },
+  "cooldowns": {
+    "venues": {
+      "Old Wharf Wet Market & Old Salt Street": { "last_used_chapter": 2, "cooldown_chapters": 15 },
+      "Qingshui Orphanage": { "last_used_chapter": 3, "cooldown_chapters": 15 },
+      "Cloudpeak Sanatorium": { "last_used_chapter": null, "cooldown_chapters": 15 },
+      "Tidewater Pavilion": { "last_used_chapter": null, "cooldown_chapters": 15 },
+      "Jinhai Pharma Headquarters": { "last_used_chapter": null, "cooldown_chapters": 15 }
+    },
+    "reversal_tropes": {
+      "street_emergency_needle_rescue": { "last_used_chapter": 1, "cooldown_chapters": 15 },
+      "famous_specialist_pulse_debunk": { "last_used_chapter": 2, "cooldown_chapters": 15 },
+      "underworld_name_drop_backfire": { "last_used_chapter": 3, "cooldown_chapters": 15 },
+      "tiered_room_upgrade_face_slap": { "last_used_chapter": null, "cooldown_chapters": 15 },
+      "pharma_clinical_blindsiding": { "last_used_chapter": null, "cooldown_chapters": 15 }
+    }
+  }
+}
