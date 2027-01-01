@@ -8,7 +8,7 @@ This repository operates an automated, open-ended Chinese-style urban web novel 
 
 * **Absolute Isolation of `.vault/`:** NEVER print, quote, summarize, allude to, or hint at any contents of `.vault/` (`WORLD_LEDGER.json`, `ARC_ROADMAP.md`, `ROLLING_MEMORY.md`), upcoming twists, hidden identities, secret backstories, off-screen conspiracies, or future arc plans in chat, tool progress commentary, or `READER_CODEX.md`.
 * **Mandatory Minimal Chat Reply:** After generating, auditing, archiving, and pushing chapters, reply in chat with **ONLY**:
-  `Chapters [X]–[Y] are live in `chapters/` and `chapters.json`.`
+  `Chapters [X]–[Y] are live in `chapters/`.`
   * If you incorporated a nudge from `READER_NOTES.md`, append **one single spoiler-free line** confirming receipt (e.g., `Your note from READER_NOTES.md has been incorporated.`), without explaining how or where it will appear.
 * **Spoiler-Free `READER_CODEX.md`:** Only record facts explicitly revealed on-page in published chapters. Never list hidden layers, secret lineages, unintroduced heroines, or unreleased elixirs in `READER_CODEX.md`.
 
@@ -93,9 +93,10 @@ This repository operates an automated, open-ended Chinese-style urban web novel 
 
 ---
 
-## 9. LIVE MANIFEST & ARCHIVE FORMAT
+## 9. CHAPTER FORMAT & ARCHIVE (BOOKBIRD)
 
-* Chapters live in `chapters/ch_XXX.md` (zero-padded 3 digits, e.g., `ch_001.md`; expand to 4 digits at Chapter 1000).
-* `chapters.json` is a JSON array of objects:
-  `{"id": 1, "title": "Chapter Title", "file": "chapters/ch_001.md", "word_count": 1750, "date": "YYYY-MM-DD"}`
+* Chapters live in `chapters/ch_XXXX.md` (zero-padded 4 digits, e.g., `ch_0001.md`, `ch_0007.md`).
+* The first non-empty line of every chapter MUST be `# Chapter N: Title` (e.g., `# Chapter 7: ...`).
+* Any scene breaks MUST use `---` on its own line.
+* Do NOT create or maintain `chapters.json` (BookBird scans `chapters/` directly).
 * Always run the 4-stage pipeline in `.agents/skills/next-chapters/SKILL.md` whenever generating chapters.

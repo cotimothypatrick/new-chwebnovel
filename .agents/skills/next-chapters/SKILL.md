@@ -9,7 +9,7 @@ Execute this 4-stage pipeline **silently** whenever the user invokes `/next-chap
 
 > **CRITICAL — SPOILER FIREWALL:**
 > Never print `.vault/` contents, Showrunner beat sheets, Auditor findings, upcoming twists, hidden identities, or future plans in chat. Keep all internal planning and QA silent. At the end of the run, output ONLY:
-> `Chapters [X]–[Y] are live in `chapters/` and `chapters.json`.`
+> `Chapters [X]–[Y] are live in `chapters/`.`
 > (Plus 1 spoiler-free confirmation line if `READER_NOTES.md` contained a note, without revealing how it was used.)
 
 ---
@@ -22,7 +22,7 @@ Execute this 4-stage pipeline **silently** whenever the user invokes `/next-chap
    - `.vault/ARC_ROADMAP.md`
    - `.vault/ROLLING_MEMORY.md`
 3. Read `READER_NOTES.md` (check if the reader left any optional 1-line nudges).
-4. Read `chapters.json` to verify the next sequential chapter numbers (`N`, `N+1`, `N+2`).
+4. List `chapters/` (zero-padded 4-digit files like `ch_0001.md`) and verify `current_chapter` in `.vault/WORLD_LEDGER.json` to confirm the next sequential chapter numbers (`N`, `N+1`, `N+2`).
 5. Plan the next 3 chapters beat-by-beat internally (do NOT output this plan in chat):
    - **Cooldown Check:** Verify no venue or reversal formula in `.vault/WORLD_LEDGER.json` is reused within its 15-chapter cooldown window.
    - **Heroine-Anchor Check:** Verify `chapters_since_heroine` never exceeds 3, and ensure active heroines rotate cleanly across independent domains without crowding them into one room.
@@ -36,11 +36,12 @@ Execute this 4-stage pipeline **silently** whenever the user invokes `/next-chap
 
 ## Stage 2 — Drafter (Sequential Prose)
 
-Draft **one chapter at a time** into `chapters/ch_XXX.md` (e.g., `chapters/ch_001.md`):
+Draft **one chapter at a time** into `chapters/ch_XXXX.md` (zero-padded 4 digits, e.g., `chapters/ch_0007.md`):
 
-1. **Continuity Handoff:** Feed the exact last ~500 words of Chapter `N-1` (from `.vault/ROLLING_MEMORY.md` for the first chapter of the batch, and directly from the newly written `ch_XXX.md` for subsequent chapters in the batch) into the drafting context for Chapter `N`.
-2. **Formatting:**
-   - Start each file with `# Chapter [N]: [Title]`.
+1. **Continuity Handoff:** Feed the exact last ~500 words of Chapter `N-1` (from `.vault/ROLLING_MEMORY.md` for the first chapter of the batch, and directly from the newly written `ch_XXXX.md` for subsequent chapters in the batch) into the drafting context for Chapter `N`.
+2. **Formatting (BookBird):**
+   - The first non-empty line of each file MUST be `# Chapter [N]: [Title]`.
+   - Use `---` on its own line for any scene breaks.
    - Write **1,500–2,000 English words** of clean narrative prose (verify exact word count via `wc -w`).
 3. **Voice & Craft:**
    - Crisp Chinese social physics (*mianzi*, seating/room hierarchy, tea pouring, stunned silence).
@@ -81,11 +82,10 @@ After drafting all 3 chapters, audit every chapter silently against `AGENTS.md`:
    - Replace the `Last 500 Words` section with the **exact final ~500 words** of the latest chapter.
 4. **Update `READER_CODEX.md`:**
    - Add or update ONLY facts explicitly shown on-page in the newly published chapters. Zero spoilers.
-5. **Update `chapters.json`:**
-   - Append `{ "id": N, "title": "...", "file": "chapters/ch_XXX.md", "word_count": W, "date": "YYYY-MM-DD" }` for each new chapter. Validate JSON syntax.
-6. **Clear `READER_NOTES.md`:**
+5. **Clear `READER_NOTES.md`:**
    - If `READER_NOTES.md` had reader notes that were incorporated, clear it back to its empty template state.
-7. **Git Commit & Push:**
+6. **Git Commit & Push:**
+   - Do NOT create `chapters.json` (BookBird scans `chapters/` directly).
    - Stage all changes, commit with a spoiler-free commit message (e.g., `Add Chapters X-Y`), and push to `main`.
-8. **Final Reply (Spoiler Firewall):**
-   - Output ONLY: `Chapters [X]–[Y] are live in `chapters/` and `chapters.json`.` (plus a 1-line confirmation if a note from `READER_NOTES.md` was incorporated).
+7. **Final Reply (Spoiler Firewall):**
+   - Output ONLY: `Chapters [X]–[Y] are live in `chapters/`.` (plus a 1-line confirmation if a note from `READER_NOTES.md` was incorporated).
