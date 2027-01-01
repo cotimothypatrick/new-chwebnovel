@@ -9,39 +9,50 @@
 - **Ch. 1:** Grounded morning at Qinghe Clinic on Old Salt Street (reset a dock porter's dislocated elbow for 80 yuan; Ah-Liang warned Donghai Property's thugs were sniffing around Qingshui Orphanage). Elder Gu Chengde of Jinhai Pharma suffered acute pericardial-meridian collapse in his stalled Maybach outside the market; Gu Qinghuan gambled on Shen Yan over panicking Dr. Fang; Shen Yan stabilized him with 3 silver needles and 1 pinch of Amber Meridian Powder, refusing a blank check in favor of 300 yuan cash. Gu Zihao arrived with Shengzhou specialist Dr. Wei Changqing as Dr. Fang accused Shen Yan of jamming dirty needles into Elder Gu.
 - **Ch. 2:** Gu Zihao and Dr. Wei tried to frame Shen Yan and pull the sternum needle to weaponize the crisis against Gu Qinghuan before tomorrow's board vote. Shen Yan calmly dismantled Dr. Wei's missed diagnosis and called out Dr. Wei's own 3-year kidney-meridian damp-heat ailment; Elder Gu woke, stopped Dr. Wei, and ordered Gu Qinghuan to invite Shen Yan to Cloudpeak Sanatorium. Gu Qinghuan gave Shen Yan her private number and received his on a 30-yuan receipt. Minutes after the convoy left, Auntie Mei called from Qingshui Orphanage amid crashing pots as Donghai Property men blocked the gate and shoved Little Dou.
 - **Ch. 3:** Shen Yan bought warm sesame cakes from Auntie Wu, borrowed Ah-Liang's scooter, and arrived at Qingshui Orphanage to find Scarface Mao threatening Auntie Mei over a forged Donghai Property relocation notice. Shen Yan sealed one thug's shoulder meridian with a fingertip tap and dislocated Mao's wrist; when Mao bluffed using Master Bai's name, Bai Ningxue (General Manager of Tidewater Pavilion, Master Bai's niece) arrived on her seasonal charity visit, forced Mao to slap himself and flee, noticed Shen Yan's esoteric meridian-sealing skill, and handed him a matte-black Gold Room pass to meet her uncle. As Shen Yan mounted his scooter to leave, Gu Qinghuan texted urgently: Elder Gu's pulse dropped at Cloudpeak Sanatorium, Dr. Wei is telling the board Shen Yan poisoned him, and her uncle is calling the police in 30 minutes.
+- **Ch. 4:** Lin Yue (Gu Qinghuan's secretary) got Shen Yan past Cloudpeak's gate. In the VIP suite (Gu Zhengming, Gu Zihao, Dr. Wei, Dr. Fang, Third & Fourth Granduncle, quiet Dr. Han Mingyuan), Shen Yan traced the cold running up from the IV cannula and exposed Dr. Wei's uncharted coptis/gardenia/scutellaria additive (nurse confirmed Wei added it with Gu Zhengming's authorization). Dr. Han confirmed the diagnosis. Shen Yan used 5 counter-flow needles + 1 pinch of Amber Meridian Powder (pulse 48→64); Elder Gu woke, told Zhengming to send the police home and take Dr. Wei with him. Dr. Han publicly bowed to Shen Yan and left his card. Elder Gu kept only Qinghuan and Shen Yan, asking what it would take to buy three real years.
+- **Ch. 5:** Shen Yan said three years is possible with a refined pill but needs wild 80+-year sea-cliff ginseng and aged ambergris that money can't simply buy; warned Jinhai procurement leaks to Zhengming. Elder Gu granted him open Cloudpeak access (visits every second day); Dr. Wei is out. Gu Qinghuan cracked a first small smile on the portico ("thirty yuan, fuel extra"). Glue: clinic morning (egg-paying teacher, basketball ankle, porter Big Wang, Old Zhou rent banter). At Nanqiao Dried-Goods Market, Old Qiu explained real cliff ginseng/ambergris flow only through South Dock bonded warehouses under the Bai family's nod. Gu Qinghuan texted: Elder Gu walked into the boardroom and postponed the vote 60 days; she transferred 30 yuan. Shen Yan cleaned his late master's refinement tools. Bai Ningxue called: Master Bai wants him at 7 pm; Kong Haoran booked a Gold Room same floor with a provincial investor and knows his description.
+- **Ch. 6:** At Tidewater Pavilion (Bronze ground / Silver 2nd / Gold 3rd / single Diamond room 4th), Kong Haoran and provincial investor Mr. Zhuo caught Shen Yan in the forecourt; Kong mocked him, lobby manager scanned the pass (Gold, personal invitation of Bai Ningxue); Kong called it a charity courtesy card. Bai Ningxue descended the roped private stair, walked past Kong, and announced Master Bai awaited Shen Yan in the Diamond Room; Mr. Zhuo now doubts Kong; Bai told Kong her uncle knows about the Sycamore Lane notice. Master Bai poured tea himself (unprecedented). After his muffled cough, Shen Yan diagnosed an old left-lung wound from a steel bar plus cold water 10–11 years ago, worsening every winter, forms abandoned 3 years ago, under two years left. Bai Ningxue dropped her teacup.
 
 ## Last 500 Words (Exact Handoff Tail)
 
-Mao scrambled upright as though pardoned from execution, shouting at his pale crew to haul the limp buzz-cut thug into the back SUV. Within thirty seconds, both trucks roared down Sycamore Lane, leaving the iron chain in the dirt.
+Bai Ningxue turned toward the private staircase. Shen Yan followed. At the foot of the stairs, she paused and glanced back over her bare shoulder, not at Shen Yan, but at Kong Haoran.
 
-Quiet returned to the courtyard.
+"Young Master Kong," she said pleasantly. "Gold Room Two is ready. Please enjoy your dinner. And send Director Kong my regards—and my uncle's. He asked me to say he's heard all about the relocation notice at Sycamore Lane."
 
-While her assistant carried the winter coats inside with Auntie Mei, Bai Ningxue paused beside the weathered stone garden table where Shen Yan was calmly rinsing dust off his hands at a brass tap.
+She went up the stairs. The silk rope was hooked back into place behind them.
 
-Her sharp eyes lingered on him three full seconds longer than usual. Mao's crew hadn't noticed, yet Bai Ningxue had grown up beside Haizhou's fiercest martial retainers. As the buzz-cut thug was hauled away, his entire right arm hung dead without swelling or fracture. A single fingertip tap beneath the collarbone sealing a meridian clean—the exact esoteric skill her uncle had been quietly searching Haizhou ten years to find.
+---
 
-"Clean work," Bai Ningxue said smoothly, stopping two paces away, faint white osmanthus trailing her burgundy coat. "A bone-setter who knows meridian-sealing, and doesn't flinch at Master Bai's name. Who taught you?"
+The fourth floor was quieter than anything in Haizhou.
 
-Shen Yan shut off the tap and dried his hands on a faded handkerchief. "My late master ran a small herbal shop on Old Salt Street. Taught me where not to hit people if I don't want to pay hospital bills."
+A single broad room walled in dark cedar opened onto a glass gallery that hung out over the sea. No chandeliers. Only paper lanterns, a low rosewood tea table, and the distant sound of the surf.
 
-A faint curve touched Bai Ningxue's lips. Every man in Haizhou either stammered under her family's shadow or puffed his chest to impress her. This lean doctor in a washed cotton jacket spoke to her as casually as to a neighbor buying dried herbs.
+Master Bai Zhenhai sat behind the tea table.
 
-She drew a heavy matte-black card embossed with silver tidal waves from her clutch and laid it on the stone table.
+He was in his early sixties, broad-shouldered, with close-cropped iron-gray hair and the thick wrists of a man who had once loaded cargo with his own hands. He wore a plain black cotton jacket not much better than Shen Yan's. Only his eyes—heavy-lidded, patient, deeply tired—told anyone who he was.
 
-"Tidewater Pavilion's Gold Room pass," she said evenly. "Businessmen in Haizhou spend two million a year just to sit inside our Bronze rooms. Gold rooms are by personal invitation only."
+He did not rise. But when Shen Yan sat across from him, Master Bai reached for the clay teapot himself.
 
-Shen Yan glanced at the matte-black pass, then up into her clear, calculating eyes. "Is your uncle sick, or just lonely?"
+Bai Ningxue, halfway to kneeling at the table to serve, froze. In twenty-five years, she had never seen her uncle pour tea for a guest. Provincial officials poured for him.
 
-Bai Ningxue's poised smile froze for half a heartbeat—genuine surprise flickering behind her amber gaze before smooth grace returned.
+Master Bai filled Shen Yan's cup, then his own, and after a moment, his niece's.
 
-"Sharp," she murmured softly. "Bring that card to Tidewater Pavilion when your clinic is slow. My uncle would very much like to pour you a cup of tea—and discuss a private fee."
+"My niece tells me you can seal a meridian with one finger," he said, voice deep and rough as gravel. "And that you asked if I was sick or lonely."
 
-"If the tea's free, I might stop by," Shen Yan replied deadpan, slipping the matte-black pass casually into his jacket pocket beside his biscuit-tin change.
+"I did."
 
-A bright spark of intrigue lit Bai Ningxue's eyes before she nodded lightly and returned to her waiting Hongqi sedan.
+"Which do you think?"
 
-Shen Yan stayed fifteen minutes to clean Little Dou's palm, watch the children eat warm sesame cakes, and reassure Auntie Mei. As he walked back under the sycamores and swung a leg over Ah-Liang's scooter, his phone buzzed sharply once in his pocket.
+Before Shen Yan could answer, Master Bai turned his head aside and coughed into a folded white handkerchief. It was a muffled, practiced cough, the kind a man learns to keep small after years of hiding it. It lasted three seconds.
 
-The screen lit up with a single terse text from Gu Qinghuan's private number:
+He folded the handkerchief at once and tucked it away. But Shen Yan had seen the faint rust-colored fleck at its center. He had heard the thin, wet rattle at the bottom of the breath, deep on the left side, and the way Master Bai's right hand had pressed flat against his ribs beneath the table.
 
-*Grandfather's pulse just dropped at Cloudpeak Sanatorium. Dr. Wei is telling the board your powder poisoned him. My uncle calls the police in thirty minutes. Come now.*
+Shen Yan set down his teacup.
+
+"Left lung," he said quietly. "An old wound. Something heavy and blunt—a steel bar, not a blade. Then cold water before it could close. Ten years ago, maybe eleven."
+
+Master Bai went absolutely still.
+
+"It never healed. It's been tearing a little wider every winter," Shen Yan continued, in the same flat, even voice. "You stopped practicing your forms three years ago because they made you cough blood. Without proper treatment, you have less than two years left."
+
+Across the rosewood table, Bai Ningxue's teacup slipped from her fingers and cracked against the floor.

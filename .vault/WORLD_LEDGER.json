@@ -2,13 +2,13 @@
   "meta": {
     "working_title": "The Old-City Clinic Heir",
     "setting": "Haizhou (prosperous coastal second-tier Chinese city)",
-    "current_chapter": 3,
+    "current_chapter": 6,
     "active_arc": "Arc 1: Salt Mist and Silver Needles (Ch. 1-20)",
     "home_city_lock_until": 120,
-    "domestic_chapters": 3,
+    "domestic_chapters": 6,
     "overseas_chapters": 0,
     "chapters_since_heroine": 0,
-    "last_glue_scene_chapter": 3,
+    "last_glue_scene_chapter": 5,
     "confrontations_since_glue": 1
   },
   "protagonist": {
@@ -21,31 +21,47 @@
       "status": "Awakened three months prior via hairline crack; Nine-Spring Medical Canon & Tide-Breath Internal Method active"
     },
     "items_held": [
-      "Gu Qinghuan's private matte-white phone card (left beside biscuit tin at Qinghe Clinic)",
-      "Tidewater Pavilion matte-black Gold Room pass (given by Bai Ningxue in Ch. 3)",
-      "300 yuan cash from Gu Qinghuan (partial spent on sesame cakes for Qingshui Orphanage)"
+      "Gu Qinghuan's private matte-white phone card",
+      "Tidewater Pavilion matte-black Gold Room pass (issued by Bai Ningxue; used Ch. 6)",
+      "Dr. Han Mingyuan's personal card (standing invitation to tea, Ch. 4)",
+      "Remaining cash from Gu Qinghuan + 30-yuan house-call transfer (Ch. 5)",
+      "Late master's refinement tools cleaned and laid out at Qinghe Clinic (brass mortar, clay brazier, porcelain dishes)"
     ],
     "iceberg_tiers": {
       "layer_0": {
         "label": "Old-City Clinic Doctor",
         "status": "public",
-        "known_by": ["Old Wharf Market locals", "Qingshui Orphanage", "Gu family", "Dr. Wei Changqing", "Scarface Mao", "Bai Ningxue"]
+        "known_by": [
+          "Old Wharf Market locals",
+          "Qingshui Orphanage",
+          "Gu family",
+          "Dr. Wei Changqing",
+          "Scarface Mao",
+          "Bai Ningxue",
+          "Dr. Han Mingyuan",
+          "Kong Haoran",
+          "Old Qiu (Nanqiao Market)"
+        ]
       },
       "layer_1": {
         "label": "Esoteric Master (Pulse-Reading, Golden-Needle Medicine, Alchemy, Internal Martial Arts)",
         "window": "Ch. 1-100",
         "status": "emerging_gradually",
         "known_by": [
-          "Gu Qinghuan (partial — witnessed emergency needlework & impossible symptom diagnosis)",
-          "Elder Gu Chengde (partial — felt genuine pericardial warmth from needles & powder)",
-          "Bai Ningxue (partial — spotted clean clavicle meridian-sealing tap)"
+          "Gu Qinghuan (partial — witnessed two emergency needle rescues and the cold-drip exposure)",
+          "Elder Gu Chengde (partial — told a refined pill can buy him three years)",
+          "Bai Ningxue (partial — meridian-sealing tap; witnessed one-glance diagnosis of Master Bai)",
+          "Dr. Han Mingyuan (partial — witnessed counter-flow 'rising tide' needling; bowed publicly)",
+          "Master Bai Zhenhai (partial — his lung wound read across the tea table in Ch. 6)"
         ]
       },
       "layer_2": {
         "label": "Secret Owner of Canglan Holdings & Exiled Heir of the Beijing Shen Clan",
         "window": "Ch. 101-250+",
         "status": "strictly_sealed",
-        "known_by": ["Tang Boxun (off-screen steward)"]
+        "known_by": [
+          "Tang Boxun (off-screen steward)"
+        ]
       }
     }
   },
@@ -65,7 +81,7 @@
     {
       "id": "master_bai_lung_injury",
       "summary": "Haizhou underworld patriarch Bai Zhenhai suffers from a decade-old shattered lung-meridian sustained in a dockside ambush; he has fewer than two years left without esoteric intervention.",
-      "revealed_on_page": false,
+      "revealed_on_page": "partial_ch6 (Shen Yan diagnosed it aloud in the Diamond Room; full backstory not yet told)",
       "unlock_window": "Arc 1 (Ch. 6-13)"
     },
     {
@@ -83,10 +99,10 @@
       "title": "President, Jinhai Pharmaceutical Group",
       "domain": "Pharmaceuticals, clinical R&D, herbal supply chains, corporate boardrooms",
       "personality": "Icy, sharp, calculating, fiercely protective of her dying grandfather Elder Gu Chengde",
-      "status": "active_crisis_at_cloudpeak",
-      "trust_level": 25,
-      "intimacy_stage": "guarded_respect",
-      "last_appearance_chapter": 3
+      "status": "crisis_stabilized_board_vote_postponed_60_days",
+      "trust_level": 40,
+      "intimacy_stage": "guarded_respect_first_crack (smiled on Cloudpeak portico; watched him leave)",
+      "last_appearance_chapter": 5
     },
     "bai_ningxue": {
       "name": "Bai Ningxue",
@@ -95,10 +111,10 @@
       "title": "General Manager, Tidewater Pavilion",
       "domain": "Ultra-exclusive tiered private dining (Bronze/Silver/Gold/Diamond rooms), high-society intelligence, VIP security, gray-world arbitration",
       "personality": "Poised, glamorous, observant, razor-witted, quietly generous toward Qingshui Orphanage",
-      "status": "active_invited_to_tidewater",
-      "trust_level": 20,
-      "intimacy_stage": "intrigued_allies",
-      "last_appearance_chapter": 3
+      "status": "active_hosting_diamond_room_meeting",
+      "trust_level": 35,
+      "intimacy_stage": "intrigued_allies_warming (laughed on phone; publicly escorted him past Kong)",
+      "last_appearance_chapter": 6
     },
     "pei_zhiyao": {
       "name": "Pei Zhiyao",
@@ -116,16 +132,25 @@
   "grudges_and_rivalries": [
     {
       "id": "gu_boardroom_and_dr_wei",
-      "rivals": ["Gu Zihao (cousin)", "Gu Zhengming (uncle)", "Dr. Wei Changqing (Shengzhou celebrity TCM specialist)", "Dr. Fang Bowen (attending physician)"],
-      "stage": 1,
-      "current_status": "Stage 1 face-check suffered on Old Salt Street when Elder Gu woke and stopped Dr. Wei. Now launching Stage 2 trap at Cloudpeak Sanatorium—claiming Shen Yan's powder poisoned Elder Gu and threatening police intervention within 30 minutes.",
+      "rivals": [
+        "Gu Zihao (cousin)",
+        "Gu Zhengming (uncle)",
+        "Dr. Wei Changqing (Shengzhou celebrity TCM specialist)",
+        "Dr. Fang Bowen (attending physician)"
+      ],
+      "stage": 2,
+      "current_status": "Stage 2 complete (Ch. 4): Shen Yan exposed Dr. Wei's unauthorized cold-herb IV additive (ordered with Gu Zhengming's authorization) before Third/Fourth Granduncle and Dr. Han; Elder Gu dismissed the police and Dr. Wei. Elder Gu walked into the boardroom (Ch. 5) and postponed the vote 60 days. Gu Zhengming silent and humiliated; Gu Zihao openly hateful. Stage 3 (Kessler-Huadong alliance, stock dumping) pending per Mini-Arc 1C.",
       "resolved": false
     },
     {
       "id": "kong_orphanage_landgrab",
-      "rivals": ["Scarface Mao (Donghai Property enforcer)", "Kong Haoran (Young Master of Haizhou second-tier Kong family)", "Director Kong Dechang"],
-      "stage": 1,
-      "current_status": "Stage 1 proxy clash: Shen Yan dislocated Mao's wrist and sealed a thug's shoulder meridian; Bai Ningxue exposed Mao's false Master Bai bluff and sent Donghai Property fleeing. Kong Haoran has not yet appeared personally (Stage 2 pending).",
+      "rivals": [
+        "Scarface Mao (Donghai Property enforcer)",
+        "Kong Haoran (Young Master of Haizhou second-tier Kong family)",
+        "Director Kong Dechang"
+      ],
+      "stage": 2,
+      "current_status": "Stage 2 complete (Ch. 6): Kong Haoran tried to humiliate Shen Yan in Tidewater forecourt before provincial investor Mr. Zhuo; Bai Ningxue personally descended the private stair, walked past Kong, escorted Shen Yan to Diamond Room, and conveyed Master Bai's awareness of the Sycamore Lane notice. Mr. Zhuo now doubts Kong. Stage 3 retaliation (provincial martial enforcer, landlord/inspector pressure) pending.",
       "resolved": false
     }
   ],
@@ -148,6 +173,24 @@
         "role": "Orphanage younger brother & dried-herb market runner",
         "value": "Low-level medicinal herb sourcing & street intelligence",
         "status": "active"
+      },
+      {
+        "name": "Old Qiu",
+        "role": "Veteran wholesale herb dealer, Nanqiao Dried-Goods Market",
+        "value": "Herb-authentication expertise; knowledge of outer-island cliff-ginseng diggers and South Dock bonded warehouse flows",
+        "status": "respectful_observer"
+      },
+      {
+        "name": "Big Wang",
+        "role": "South Dock porter (elbow patient)",
+        "value": "South Dock word-of-mouth; cousin drives for Cloudpeak Sanatorium",
+        "status": "active"
+      },
+      {
+        "name": "Lin Yue",
+        "role": "Gu Qinghuan's secretary",
+        "value": "Inside-Jinhai gatekeeper and messenger",
+        "status": "active"
       }
     ],
     "elite_nodes": [
@@ -155,19 +198,19 @@
         "name": "Elder Gu Chengde",
         "role": "Founder & Chairman, Jinhai Pharmaceutical Group",
         "value": "Haizhou corporate elder, pharmaceutical manufacturing & distribution backbone",
-        "status": "warmly_disposed_in_crisis"
+        "status": "loyal_patient_awaiting_three_year_pill; open access to Cloudpeak granted"
       },
       {
         "name": "Dr. Han Mingyuan",
         "role": "Retired Head of Traditional Medicine, Haizhou First Hospital",
         "value": "Medical-circle credibility and provincial regulatory endorsement",
-        "status": "unintroduced_next_ch4"
+        "status": "respectful_ally_standing_tea_invitation (Ch. 4)"
       },
       {
         "name": "Master Bai Zhenhai",
         "role": "Haizhou Underground Patriarch & Tidewater Pavilion Backer",
         "value": "Dock access, VIP security, gray-world arbitration, rare wild-herb channels",
-        "status": "invitation_extended_via_bai_ningxue"
+        "status": "met_in_diamond_room_ch6; personally poured tea; diagnosis delivered"
       }
     ]
   },
@@ -188,14 +231,18 @@
         "status": "board_succession_crisis"
       }
     ],
-    "future_domains": ["Coastal Port Logistics", "Luxury Wellness Sanatorium", "Private Hospitality & Auction House"]
+    "future_domains": [
+      "Coastal Port Logistics",
+      "Luxury Wellness Sanatorium",
+      "Private Hospitality & Auction House"
+    ]
   },
   "elixir_ledger": {
     "tier_1_early_game": [
       {
         "name": "Amber Meridian Powder",
         "grade": "Fragmentary / Low-Grade Hand-Ground Alchemical Powder",
-        "inventory": "2 sealed vials + 1 opened vial (approx. 2 pinches remaining)",
+        "inventory": "2 sealed vials + 1 opened vial (approx. 1 pinch remaining)",
         "unit": "porcelain vials",
         "effect": "Rapidly dissolves acute cold-stagnation clots and stabilizes failing organ meridians for 24-48 hours.",
         "dispensed_to": [
@@ -204,6 +251,12 @@
             "recipient": "Elder Gu Chengde",
             "dose": "1 pinch (fractional)",
             "outcome": "Pulled out of acute cardiac-meridian arrest on Old Salt Street"
+          },
+          {
+            "chapter": 4,
+            "recipient": "Elder Gu Chengde",
+            "dose": "1 pinch (fractional)",
+            "outcome": "Reversed cold-herb IV sabotage at Cloudpeak; pulse 48 -> 64"
           }
         ]
       },
@@ -213,7 +266,13 @@
         "inventory": 0,
         "unit": "whole pills (normally split into quarter/half doses)",
         "effect": "Repairs severe chronic organ necrosis or shattered internal martial meridians; quarter-pill saves a dying patriarch or heals a crippled martial master.",
-        "dispensed_to": []
+        "dispensed_to": [],
+        "required_ingredients": [
+          "Wild sea-cliff ginseng (80+ years, outer-island rock-dug; flows via South Dock bonded warehouses under Bai influence)",
+          "Aged gray ambergris (same channel)",
+          "Other supporting herbs (Shen Yan's stock)"
+        ],
+        "status": "tools_prepared_ch5; ingredients_sought_via_bai_channel"
       }
     ],
     "tier_2_mid_long_game": [
@@ -229,18 +288,76 @@
   },
   "cooldowns": {
     "venues": {
-      "Old Wharf Wet Market & Old Salt Street": { "last_used_chapter": 2, "cooldown_chapters": 15 },
-      "Qingshui Orphanage": { "last_used_chapter": 3, "cooldown_chapters": 15 },
-      "Cloudpeak Sanatorium": { "last_used_chapter": null, "cooldown_chapters": 15 },
-      "Tidewater Pavilion": { "last_used_chapter": null, "cooldown_chapters": 15 },
-      "Jinhai Pharma Headquarters": { "last_used_chapter": null, "cooldown_chapters": 15 }
+      "Old Wharf Wet Market & Old Salt Street": {
+        "last_used_chapter": 2,
+        "cooldown_chapters": 15
+      },
+      "Qingshui Orphanage": {
+        "last_used_chapter": 3,
+        "cooldown_chapters": 15
+      },
+      "Cloudpeak Sanatorium": {
+        "last_used_chapter": 5,
+        "cooldown_chapters": 15
+      },
+      "Tidewater Pavilion": {
+        "last_used_chapter": 6,
+        "cooldown_chapters": 15
+      },
+      "Jinhai Pharma Headquarters": {
+        "last_used_chapter": null,
+        "cooldown_chapters": 15
+      },
+      "Nanqiao Dried-Goods Market": {
+        "last_used_chapter": 5,
+        "cooldown_chapters": 15
+      },
+      "Qinghe Clinic (home base — glue only, exempt)": {
+        "last_used_chapter": 5,
+        "cooldown_chapters": 0
+      }
     },
     "reversal_tropes": {
-      "street_emergency_needle_rescue": { "last_used_chapter": 1, "cooldown_chapters": 15 },
-      "famous_specialist_pulse_debunk": { "last_used_chapter": 2, "cooldown_chapters": 15 },
-      "underworld_name_drop_backfire": { "last_used_chapter": 3, "cooldown_chapters": 15 },
-      "tiered_room_upgrade_face_slap": { "last_used_chapter": null, "cooldown_chapters": 15 },
-      "pharma_clinical_blindsiding": { "last_used_chapter": null, "cooldown_chapters": 15 }
+      "street_emergency_needle_rescue": {
+        "last_used_chapter": 1,
+        "cooldown_chapters": 15
+      },
+      "famous_specialist_pulse_debunk": {
+        "last_used_chapter": 2,
+        "cooldown_chapters": 15
+      },
+      "underworld_name_drop_backfire": {
+        "last_used_chapter": 3,
+        "cooldown_chapters": 15
+      },
+      "tiered_room_upgrade_face_slap": {
+        "last_used_chapter": 6,
+        "cooldown_chapters": 15
+      },
+      "pharma_clinical_blindsiding": {
+        "last_used_chapter": null,
+        "cooldown_chapters": 15
+      },
+      "iv_drip_sabotage_exposure": {
+        "last_used_chapter": 4,
+        "cooldown_chapters": 15
+      },
+      "retired_authority_public_bow": {
+        "last_used_chapter": 4,
+        "cooldown_chapters": 15
+      },
+      "one_glance_hidden_illness_diagnosis": {
+        "last_used_chapter": 6,
+        "cooldown_chapters": 15
+      }
     }
-  }
+  },
+  "rivals_minor": [
+    {
+      "name": "Mr. Zhuo",
+      "role": "Provincial-capital investor evaluating Donghai Property's Sycamore Lane project",
+      "status": "doubting_kong_after_ch6",
+      "potential": "Could flip into network node or withdraw funding from Kong"
+    }
+  ]
 }
