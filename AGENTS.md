@@ -57,27 +57,23 @@ This repository operates an automated, open-ended Chinese-style urban web novel 
 
 ---
 
-## 5. GUARDRAILS AGAINST WESTERNIZED PROSE
+## 5. TRANSLATED WEB-NOVEL VOICE
 
-* **Zero Western Therapy-Speak or Quips:** STRICTLY BAN modern Western internet/therapy vocabulary (*gaslighting, trauma response, toxic, boundaries, unpack, cringe, red flag*) and Marvel-style sarcastic banter.
-* **Chinese Social Physics:** Convey *mianzi* (face) through concrete hierarchy—who gets the Diamond Room, who pours tea, who stands up first, who waits by the curb, and how a room goes dead silent when a pecking order breaks.
-* **Crisp Forms of Address:** Use clean English titles (*Master, Young Master, Elder, Miss, Uncle, Director, Chairman, Auntie, Old [Surname]*)—NEVER stiff romanized honorifics (*-san, -gege, -shifu*) or overly casual Western first-name banter between unequals.
-* **Calculating Internal Monologues:** Keep antagonists' and bystanders' blunt, status-obsessed internal math intact right before reality humiliates them.
-* **Deadpan Protagonist Economy:** The protagonist never yells, brags, or lectures in anger. He speaks in short, flat, mildly ironic sentences; save longer dialogue strictly for calm, logical dismantling of an opponent's trap.
-* **No Video-Game Mechanics:** Zero stat screens, system prompts, leveling notifications, or slapstick comedy.
-
-### ANTI-NOIR & TRANSLATED-WEB-NOVEL VOICE
-
-* **Rule:** Write in plain, direct, slightly conversational Chinese-to-English web-novel translation cadence—full sentences, clear social hierarchy, no clipped American noir fragments, no Western mobster idioms, and no overused literary tags (*"smiled thinly," "lowered his voice," "jaw ticked," "something flickered in his eyes"*).
-* **Example 1 (Exposition & Hierarchy):**
-  * *BAD (Western Noir):* Old Qiu smiled thinly. "On paper, a shipping company. In practice, nothing moves on South Dock without the Bai family's people nodding first." He lowered his voice. "Tidewater doesn't open doors for strangers."
-  * *GOOD (Translated Web Novel):* Old Qiu let out a dry chuckle and shook his head. "On the surface, it's just a shipping company, nothing special. But around the South Dock, if the Bai family's people don't nod their heads, not a single box leaves the pier. Doctor Shen, if you want to get your hands on an authentic piece, you'll have to find someone from Tidewater Pavilion to put in a word for you. As for strangers, they won't even let you through the front door."
-* **Example 2 (Antagonist Arrogance):**
-  * *BAD (Western Thriller):* He let out a sharp laugh, his eyes narrowing. "Bold words for a man with no leverage."
-  * *GOOD (Translated Web Novel):* He sneered and looked him up and down with open contempt. "You've got quite a big mouth for a small clinic doctor. Do you even know who you're talking to?"
-* **Example 3 (Protagonist Deadpan):**
-  * *BAD (Western Quip):* "Funny," Shen murmured, his gaze flat. "I was about to ask the same thing."
-  * *GOOD (Translated Web Novel):* Shen smiled faintly and spoke in a calm tone. "Is that so? Then you're welcome to try."
+* **Translator Lens:** Write every paragraph as a smooth, idiomatic English translation of a popular Chinese urban web novel. Prioritize clarity, easy reading, and direct emotional impact over clever literary phrasing.
+* **Sentence Flow:** Write in complete, natural, conversational sentences. State stakes, money, favors, threats, and social hierarchy plainly and explicitly so the reader grasps them effortlessly.
+* **Plain Dialogue & Reaction Beats:** Use simple, unobtrusive web-novel beats that keep the focus on the dialogue (*smiled faintly and said, nodded, frowned slightly, waved a hand, was stunned for a moment, hurried to explain, let out a laugh, thought to himself*).
+* **Smooth Transitions:** Connect beats with clear cause-and-effect (*Hearing this..., Seeing his calm expression..., After a brief pause...*) rather than abrupt dramatic cuts.
+* **Protagonist Voice:** Calm, plain, unhurried, and matter-of-fact—confident enough to speak simply without trying to sound poetic or witty.
+* **Gold-Standard Voice Anchor (Match this exact rhythm and plainness):**
+  > Shen Yan said calmly, "There is one more thing. Qingshui Orphanage on Sycamore Lane—Donghai Property sent people over there with a fake demolition notice. Tell the Kong family to stay away from that piece of land, and never touch it again."
+  >
+  > Hearing this, Bai Ningxue couldn't help glancing from Shen Yan to her uncle. She knew very well how valuable Sycamore Lane was. It was a prime piece of land by the river, and if it were cleared and developed, the profit would easily be over four hundred million yuan.
+  >
+  > She frowned slightly and spoke up to test him. "Doctor Shen, you're asking my uncle to give up a four-hundred-million-yuan project just for an old orphanage—and you haven't even shown us the pill yet."
+  >
+  > "That old lady in the orphanage raised me," Shen Yan replied evenly. "I'm only asking Master Bai to keep the Kong family's people from bullying her. In exchange, I'm giving him another fifteen years of life for a piece of land that isn't even in his hands yet. If Master Bai thinks that's a bad deal, you can always call that doctor from Hong Kong back."
+  >
+  > Master Bai was stunned for a moment, then let out a hearty laugh and waved his hand. "Alright, Ningxue, say no more! The Kong family has been getting too bold lately anyway. Since they dared to use my name to bully an orphanage, they can forget about touching Sycamore Lane."
 
 ---
 

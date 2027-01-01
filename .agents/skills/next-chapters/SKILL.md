@@ -45,12 +45,10 @@ Draft **one chapter at a time** into `chapters/ch_XXXX.md` (zero-padded 4 digits
    - Use `---` on its own line for any scene breaks.
    - Write **1,500–2,000 English words** of clean narrative prose (verify exact word count via `wc -w`).
 3. **Voice & Craft:**
-   - Crisp Chinese social physics (*mianzi*, seating/room hierarchy, tea pouring, stunned silence).
-   - Calculating, blunt internal monologues for antagonists and bystanders.
-   - Deadpan, economical dialogue for the protagonist—short, flat, mildly ironic; longer lines only when calmly dismantling a trap.
-   - Clean English titles (`Elder`, `Miss`, `Young Master`, `Master`, `Director`, `Auntie`, `Old [Surname]`); zero romanized honorifics (`-san`, `-gege`, `-shifu`).
-   - Zero Western therapy-speak, internet slang, Marvel quips, or video-game stat prompts.
-   - If an intimate scene occurs, keep it evocative, unhurried, and unmistakable while strictly banning crude anatomical slang.
+   - Use the **TRANSLATED WEB-NOVEL VOICE** section in `AGENTS.md` (including the Gold-Standard Voice Anchor) as your primary voice target.
+   - Write every paragraph as a smooth, plain, idiomatic English translation of a popular Chinese urban web novel: complete, conversational sentences; explicit stakes, money, favors, threats, and social hierarchy; unobtrusive reaction beats (*smiled faintly and said, nodded, frowned slightly, waved a hand, was stunned for a moment*); and clear cause-and-effect transitions (*Hearing this..., Seeing his calm expression..., After a brief pause...*).
+   - Keep the protagonist's voice calm, plain, unhurried, and matter-of-fact—confident enough to speak simply without trying to sound poetic or witty.
+   - Use clean English titles (`Elder`, `Miss`, `Young Master`, `Master`, `Director`, `Auntie`, `Old [Surname]`) and keep intimate scenes evocative, unhurried, and unmistakable while strictly banning crude anatomical slang.
 
 ---
 
@@ -60,14 +58,14 @@ After drafting all 3 chapters, audit every chapter silently against `AGENTS.md`:
 
 1. **Word Count Check:** Confirm each chapter is within **1,500–2,000 words** (excluding markdown header). Expand or tighten any chapter outside range.
 2. **Iceberg Integrity Check:** Confirm zero premature reveals of Layer 1 (if unmotivated) or Layer 2 (strictly sealed until Ch. 101+).
-3. **Prose & Anti-Western Scan:** Grep/scan for banned therapy-speak (`gaslight`, `trauma`, `toxic`, `boundaries`, `unpack`, `cringe`, `red flag`), romanized honorifics (`-san`, `-gege`, `-shifu`), video-game terms, and crude erotic slang (`dick`, `cock`, `cunt`, `pussy`, `tits`, `fuck`). Compare drafted dialogue and narration directly against the `BAD → GOOD` examples in `AGENTS.md` (`ANTI-NOIR & TRANSLATED-WEB-NOVEL VOICE`) and flag any clipped American noir fragments, Western mobster idioms, or overused literary tags (*"smiled thinly," "lowered his voice," "jaw ticked," "something flickered in his eyes"*).
+3. **Voice Target & Prose Check:** Compare drafted dialogue, transitions, and narration directly against the **TRANSLATED WEB-NOVEL VOICE** section and Gold-Standard Voice Anchor in `AGENTS.md`. Ensure every paragraph reads smoothly and plainly in complete, conversational translated-web-novel sentences with clear cause-and-effect transitions, unobtrusive dialogue/reaction beats, explicit stakes and social hierarchy, and a calm, matter-of-fact protagonist voice. Also confirm zero crude erotic slang (`dick`, `cock`, `cunt`, `pussy`, `tits`, `fuck`).
 4. **Anti-Clone Scan:** Confirm zero leaked names from existing web novels (`Jinling`, `Emgrand`, `Rejuvenation Pill`, `Tianxiang`, `Antique Street`, `Ye Chen`).
 5. **Structure & Pacing Check:**
    - Confirm no >3 consecutive chapters without meaningful heroine presence.
    - Confirm sharp inflection-point endings on every chapter (no flat fade-outs).
    - Confirm smooth handoff between consecutive chapters.
 6. **Styling & Gaze Check:** Flag overly sterile or unobserved heroine outfits across multi-chapter stretches (ensure legs, sheer stockings/pantyhose, high heels, and short or flared skirts/dresses appear frequently as natural urban wardrobe details where appropriate), while still catching repetitive phrasing.
-7. **Auto-Rewrite:** If any chapter or scene fails any check—including any clipped noir fragments or Western thriller tags flagged against the `BAD → GOOD` examples in `AGENTS.md`—silently rewrite it in place and re-verify before moving to Stage 4 and committing.
+7. **Auto-Rewrite:** If any chapter or scene misses the **TRANSLATED WEB-NOVEL VOICE** target or fails any other check, silently rewrite it in place to match the Gold-Standard Voice Anchor in `AGENTS.md` and re-verify before moving to Stage 4 and committing.
 
 ---
 
