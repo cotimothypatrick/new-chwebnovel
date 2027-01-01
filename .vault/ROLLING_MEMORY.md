@@ -21,48 +21,48 @@
 
 ## Last 500 Words (Exact Handoff Tail)
 
-smoothed her skirt, but the hem still rode a little high over her knee; beneath it, one stocking had laddered at the ankle where she had knelt. She did not seem to notice. "She put too much sugar on them."
+smoothed her skirt, though the hem still rode a little high over her knee. Beneath it, one of her stockings had snagged and laddered at the ankle where she had knelt on the floor, though she didn't seem to notice. "She put too much sugar on them."
 
-"Yes!" Elder Gu laughed. It was a full sound and it filled the small room.
+"Yes!" Elder Gu laughed heartily. The full, booming sound filled the small clinic room.
 
-Old Zhou was standing in the open door with his hands hanging. The fruit seller stood behind him, and behind the fruit seller half of Old Salt Street, pretending to examine the shingles.
+Old Zhou was standing in the open doorway with his hands hanging at his sides. The fruit seller stood right behind him, and behind the fruit seller half of Old Salt Street was crowding around, pretending to look up at the roof shingles.
 
-Shen Yan finished writing the porridge instruction on a scrap of paper and pushed it across the counter. "Three days. No exceptions."
+Shen Yan finished writing the porridge instructions on a scrap of paper and pushed it across the counter. "Three days. No exceptions."
 
-"Doctor Shen." Gu Qinghuan's voice was very quiet. She had come to stand at the end of the counter, beside him. Her hands were clasped in front of her to keep them still. "I owe you—"
+"Doctor Shen," Gu Qinghuan said in a very quiet voice. She had walked over to stand beside him at the end of the counter, her hands clasped together in front of her to keep them from shaking. "I owe you—"
 
-"Thirty yuan," he said. "Fuel extra."
+"Thirty yuan," he said calmly. "Fuel is extra."
 
-She looked up. For a moment her face did not know what to do, and then her breath came out in a soft, helpless laugh, and she pressed the back of her fingers to her eyes.
+She looked up at him. For a moment she didn't seem to know what expression to make, and then a soft, helpless laugh escaped her. She raised the back of her fingers and pressed them lightly against her eyes.
 
-"I will pay that," she said, and her voice shook. "I will pay that every day for the rest of my life, if you let me."
+"I will pay that," she said, her voice trembling slightly. "I will pay you that every day for the rest of my life, if you'll let me."
 
-He said nothing. But when she reached out and took hold of the sleeve of his shirt, as she might have taken hold of a railing on a moving boat, he did not draw away. Her fingers were cold and trembling and very tight.
+Shen Yan didn't say anything. Still, when she reached out and caught hold of his shirt sleeve—holding on as if she were gripping a railing on a moving boat—he didn't pull away. Her fingers were cold, trembling, and very tight.
 
 "Thank you," she whispered.
 
 "Drink your tea, Miss Gu."
 
-"Gu Qinghuan."
+"Call me Gu Qinghuan."
 
 "Drink your tea, Gu Qinghuan."
 
 ---
 
-It was nearly nine when the phone on the counter lit.
+It was nearly nine o'clock when the phone on the counter lit up.
 
-Gu Qinghuan looked at it and the softness fell out of her face. She picked it up, listened for a few seconds, and said, very calmly, "Read me the last two again."
+Gu Qinghuan looked down at the screen, and the softness immediately faded from her face. She picked it up, listened for a few seconds, and spoke very calmly. "Read me the last two again."
 
 Elder Gu set down his sesame cake.
 
-Gu Qinghuan lowered the phone. "That was Lin Yue. Jinhai's three largest regional distributors in the province faxed termination notices to our sales office at seven this morning. Not a phone call. Not a negotiation. All three on the same hour, on identical letterhead." Her eyes lifted. "The cover letters carry the seal of my uncle's office."
+Gu Qinghuan lowered the phone. "That was Lin Yue. Jinhai's three largest regional distributors in the province sent faxed termination notices to our sales office at seven o'clock this morning. There wasn't even a phone call or a negotiation beforehand—all three arrived at the exact same hour, printed on the exact same letterhead." She lifted her eyes to look at them. "And the cover letters all carry the seal of my uncle's office."
 
-"Three distributors," said Shen Yan.
+"Three distributors," Shen Yan said.
 
-"Fifty-one percent of our northern sales channels. And the last notice says a *new strategic partner* is preparing to acquire their volume." She swallowed. "Lin Yue says the partner's Asia regional director landed at Haizhou airport an hour ago. A foreign name. Kessler."
+"That's fifty-one percent of our northern sales channels. The last notice also says a *new strategic partner* is getting ready to take over their volume." She swallowed hard. "Lin Yue said that partner's Asia regional director landed at Haizhou airport an hour ago. It's a foreign name—Kessler."
 
-For a moment the front room was very silent, save for the drip from the eave and the rustle of the blanket on the old man's shoulders.
+For a moment the front room went completely silent, except for the steady dripping from the eave outside and the faint rustle of the blanket over the old man's shoulders.
 
-Then Elder Gu wiped sesame from his fingers with a paper napkin, folded it neatly, and laid it on the saucer.
+Then Elder Gu wiped the sesame crumbs from his fingers with a paper napkin, folded it neatly, and placed it on his saucer.
 
-"Good," said the old man, and his eyes, for the first time in a year, were entirely clear. "Then it has begun."
+"Good," the old man said. For the first time in a year, his eyes were completely clear. "Then it has begun."

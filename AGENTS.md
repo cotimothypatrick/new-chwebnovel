@@ -66,6 +66,19 @@ This repository operates an automated, open-ended Chinese-style urban web novel 
 * **Deadpan Protagonist Economy:** The protagonist never yells, brags, or lectures in anger. He speaks in short, flat, mildly ironic sentences; save longer dialogue strictly for calm, logical dismantling of an opponent's trap.
 * **No Video-Game Mechanics:** Zero stat screens, system prompts, leveling notifications, or slapstick comedy.
 
+### ANTI-NOIR & TRANSLATED-WEB-NOVEL VOICE
+
+* **Rule:** Write in plain, direct, slightly conversational Chinese-to-English web-novel translation cadence—full sentences, clear social hierarchy, no clipped American noir fragments, no Western mobster idioms, and no overused literary tags (*"smiled thinly," "lowered his voice," "jaw ticked," "something flickered in his eyes"*).
+* **Example 1 (Exposition & Hierarchy):**
+  * *BAD (Western Noir):* Old Qiu smiled thinly. "On paper, a shipping company. In practice, nothing moves on South Dock without the Bai family's people nodding first." He lowered his voice. "Tidewater doesn't open doors for strangers."
+  * *GOOD (Translated Web Novel):* Old Qiu let out a dry chuckle and shook his head. "On the surface, it's just a shipping company, nothing special. But around the South Dock, if the Bai family's people don't nod their heads, not a single box leaves the pier. Doctor Shen, if you want to get your hands on an authentic piece, you'll have to find someone from Tidewater Pavilion to put in a word for you. As for strangers, they won't even let you through the front door."
+* **Example 2 (Antagonist Arrogance):**
+  * *BAD (Western Thriller):* He let out a sharp laugh, his eyes narrowing. "Bold words for a man with no leverage."
+  * *GOOD (Translated Web Novel):* He sneered and looked him up and down with open contempt. "You've got quite a big mouth for a small clinic doctor. Do you even know who you're talking to?"
+* **Example 3 (Protagonist Deadpan):**
+  * *BAD (Western Quip):* "Funny," Shen murmured, his gaze flat. "I was about to ask the same thing."
+  * *GOOD (Translated Web Novel):* Shen smiled faintly and spoke in a calm tone. "Is that so? Then you're welcome to try."
+
 ---
 
 ## 6. GUARDRAILS AGAINST OVERFAMILIARITY (ANTI-CLONE)

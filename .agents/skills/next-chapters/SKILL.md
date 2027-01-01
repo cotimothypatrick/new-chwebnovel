@@ -60,14 +60,14 @@ After drafting all 3 chapters, audit every chapter silently against `AGENTS.md`:
 
 1. **Word Count Check:** Confirm each chapter is within **1,500–2,000 words** (excluding markdown header). Expand or tighten any chapter outside range.
 2. **Iceberg Integrity Check:** Confirm zero premature reveals of Layer 1 (if unmotivated) or Layer 2 (strictly sealed until Ch. 101+).
-3. **Prose & Anti-Western Scan:** Grep/scan for banned therapy-speak (`gaslight`, `trauma`, `toxic`, `boundaries`, `unpack`, `cringe`, `red flag`), romanized honorifics (`-san`, `-gege`, `-shifu`), video-game terms, and crude erotic slang (`dick`, `cock`, `cunt`, `pussy`, `tits`, `fuck`).
+3. **Prose & Anti-Western Scan:** Grep/scan for banned therapy-speak (`gaslight`, `trauma`, `toxic`, `boundaries`, `unpack`, `cringe`, `red flag`), romanized honorifics (`-san`, `-gege`, `-shifu`), video-game terms, and crude erotic slang (`dick`, `cock`, `cunt`, `pussy`, `tits`, `fuck`). Compare drafted dialogue and narration directly against the `BAD → GOOD` examples in `AGENTS.md` (`ANTI-NOIR & TRANSLATED-WEB-NOVEL VOICE`) and flag any clipped American noir fragments, Western mobster idioms, or overused literary tags (*"smiled thinly," "lowered his voice," "jaw ticked," "something flickered in his eyes"*).
 4. **Anti-Clone Scan:** Confirm zero leaked names from existing web novels (`Jinling`, `Emgrand`, `Rejuvenation Pill`, `Tianxiang`, `Antique Street`, `Ye Chen`).
 5. **Structure & Pacing Check:**
    - Confirm no >3 consecutive chapters without meaningful heroine presence.
    - Confirm sharp inflection-point endings on every chapter (no flat fade-outs).
    - Confirm smooth handoff between consecutive chapters.
 6. **Styling & Gaze Check:** Flag overly sterile or unobserved heroine outfits across multi-chapter stretches (ensure legs, sheer stockings/pantyhose, high heels, and short or flared skirts/dresses appear frequently as natural urban wardrobe details where appropriate), while still catching repetitive phrasing.
-7. **Auto-Rewrite:** If any chapter or scene fails any check, silently rewrite it in place and re-verify before moving to Stage 4.
+7. **Auto-Rewrite:** If any chapter or scene fails any check—including any clipped noir fragments or Western thriller tags flagged against the `BAD → GOOD` examples in `AGENTS.md`—silently rewrite it in place and re-verify before moving to Stage 4 and committing.
 
 ---
 
