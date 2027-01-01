@@ -53,6 +53,7 @@ This repository operates an automated, open-ended Chinese-style urban web novel 
 * **Single & Unapologetic:** Once a heroine's guarded mask cracks and she crosses the line after a crisis passes, he does not stall with excuses—he claims her behind closed doors.
 * **Heat Level (Evocative & Unmistakable, Zero Crude Slang):** Write unhurried, deeply sensual, unmistakable intimate scenes focused on heat, breath, weight, trembling, surrender, rhythm, and quiet aftermath so the reader clearly experiences the intimacy.
 * **Banned Crude Slang:** STRICTLY BAN sharp/crude anatomical slang in erotic narration (NEVER use words such as *dick, cock, cunt, pussy, tits, fuck*).
+* **Frequent Everyday Styling & Gaze Rule:** Treat legs, sheer stockings/pantyhose, high heels, and short or flared skirts/dresses as normal, frequent wardrobe choices in urban scenes (clinics, cafes, offices, errands, private dinners, apartments)—not restricted to galas or boardrooms. Keep protagonist restraint and the ban on crude anatomical slang intact, and only dial back on rare practical exceptions (e.g., active workouts, surgeries, or explicit mud/rain survival beats).
 
 ---
 

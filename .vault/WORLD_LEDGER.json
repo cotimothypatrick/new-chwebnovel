@@ -359,5 +359,15 @@
       "status": "doubting_kong_after_ch6",
       "potential": "Could flip into network node or withdraw funding from Kong"
     }
-  ]
+  ],
+  "reader_preferences": {
+    "visual_motifs": [
+      "legs",
+      "stockings_pantyhose",
+      "high_heels",
+      "short_skirts_dresses",
+      "flared_skirts_dresses"
+    ],
+    "styling_frequency": "frequent_everyday"
+  }
 }
