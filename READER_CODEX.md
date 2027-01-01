@@ -6,7 +6,7 @@
 
 * **Shen Yan** — Twenty-five-year-old bone-setter and herbalist running the small, cash-only Qinghe Clinic on Old Salt Street in Haizhou. Raised at Qingshui Orphanage and apprenticed under a late Old Salt Street herbalist. Wears a dark-green jade medallion on a worn red cord that recently developed a hairline crack, sharpening his pulse-reading and meridian precision.
 * **Gu Qinghuan** — Twenty-six-year-old President of Jinhai Pharmaceutical Group. Cold, poised, and razor-sharp, fiercely protective of her ailing grandfather amid brewing boardroom tension with her uncle and cousin.
-* **Elder Gu Chengde** — Seventy-eight-year-old founder and Chairman of Jinhai Pharmaceutical Group. Suffers from severe chronic heart-meridian cold stagnation; pulled back from acute collapse by Shen Yan on Old Salt Street and again at Cloudpeak Sanatorium. Asked Shen Yan to buy him three real years, granted him open access to Cloudpeak, and walked into the boardroom to postpone the board vote by sixty days.
+* **Elder Gu Chengde** — (Cured with a quarter Spring-Marrow Pill at Qinghe Clinic; heart now warm.) Seventy-eight-year-old founder and Chairman of Jinhai Pharmaceutical Group. Suffers from severe chronic heart-meridian cold stagnation; pulled back from acute collapse by Shen Yan on Old Salt Street and again at Cloudpeak Sanatorium. Asked Shen Yan to buy him three real years, granted him open access to Cloudpeak, and walked into the boardroom to postpone the board vote by sixty days.
 * **Gu Zihao** — Gu Qinghuan's ambitious cousin who brought in Shengzhou specialist Dr. Wei Changqing and seeks to strip Gu Qinghuan's signing power ahead of Jinhai Pharma's board vote.
 * **Dr. Wei Changqing** — Sixty-two-year-old celebrity traditional physician from Shengzhou retained by Gu Zihao's father. Publicly embarrassed on Old Salt Street, then exposed at Cloudpeak Sanatorium for adding uncharted cold herbs to Elder Gu's IV drip; dismissed by Elder Gu.
 * **Dr. Fang Bowen** — Elder Gu's Western-trained attending physician whose attempted epinephrine injection Shen Yan halted on Old Salt Street.
@@ -26,7 +26,9 @@
 * **Big Wang** — South Dock porter whose elbow Shen Yan reset.
 * **Section Chief Cao** — Official from the Old South District Health and Market Supervision Bureau acting under Deputy Director Kong's office who served Qinghe Clinic a temporary suspension notice.
 * **Manager Cai** — Warehouse keeper at South Dock Bonded Warehouse No. 4 caught trying to pass off grafted ginseng and paraffin-cut ambergris before Bai Ningxue forced him to open the inner iron safe.
-* **Qin Wu ("Iron-Hand Qin")** — Enforcer from Shengzhou's underground boxing circuit hired by Kong Haoran for two million yuan; his gray Shengzhou van was spotted parked at the mouth of Old Salt Street.
+* **Qin Wu ("Iron-Hand Qin")** — Enforcer from Shengzhou's underground boxing circuit hired by Kong Haoran for two million yuan; disabled by Shen Yan outside Qinghe Clinic, confessed on recording, and sent home to Shengzhou.
+* **Lu Jian** — Bai Ningxue's lean, mustached Tidewater intelligence chief.
+* **Auntie Wu** — Sesame-cake stall keeper near Qinghe Clinic.
 
 ## Locations & Factions
 
@@ -44,3 +46,4 @@
 
 * **Amber Meridian Powder** — Pale golden-amber herbal powder hand-ground by Shen Yan over a clay brazier; a single pinch paired with three silver needles pulled Elder Gu out of acute cardiac-meridian arrest.
 * **Wild Sea-Cliff Ginseng & Aged Ambergris** — Genuine 90-year outer-island iron-skin sea-cliff ginseng and drift-grade gray ambergris secured by Shen Yan from South Dock Bonded Warehouse No. 4 to refine his healing pill for Elder Gu and Master Bai.
+* **Spring-Marrow Pill** — Amber, longan-sized pill refined overnight by Shen Yan from the 90-year ginseng and ambergris; two were made. One quarter dissolved in hot water, with needles, cured Elder Gu's chest.

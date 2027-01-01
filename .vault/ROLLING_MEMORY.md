@@ -15,51 +15,54 @@
 - **Ch. 7:** In the Diamond Room, Master Bai confirmed the Pier Seven rebar ambush eleven years ago and 9-degree harbor swim. Shen Yan named his terms: 80+-year wild sea-cliff ginseng and drift-grade gray ambergris from South Dock Warehouse Four (half the refined pill for Master Bai, half for Shen Yan's other patient) plus Sycamore Lane placed permanently off-limits to the Kongs. Bai Ningxue tested him on the 400M-yuan lot and demanded proof first; Shen Yan used three vibrating silver needles + subtle internal warmth to draw a near-black surface clot from Master Bai's left lung, letting him breathe cleanly for the first time in three years (charging 30 yuan for the needles). Downstairs in Gold Room Two, Mr. Zhuo walked out on Kong Haoran's cold dinner over Sycamore Lane. Humiliated, Kong Haoran bypassed his father and called Shengzhou enforcer Master Qin (2 million yuan to break Shen Yan's hands) while setting his uncle at the District Health Bureau on Qinghe Clinic.
 - **Ch. 8:** Grounded morning glue at Qinghe Clinic (Old Zhou brought two sea bass; Auntie Wu's stiff neck; Ah-Liang brought supporting pill-base herbs from Old Qiu and reported Donghai Property men quietly scraped the forged relocation notice off Qingshui Orphanage at dawn). Afternoon: Gu Qinghuan drove alone to Old Salt Street in a charcoal Porsche (camel trench, ivory blouse, flared charcoal skirt, sheer smoky pantyhose, black pointed heels); over roasted barley tea in the back courtyard, she opened up about her parents' coastal expressway death at seventeen and Elder Gu holding Jinhai for nine years, leaving her private Jinhai analytical lab card. Ten minutes after she left, Section Chief Cao (Deputy Director Kong's office) slapped a red-stamped Temporary Suspension Notice on the counter demanding a provincial-level specialist endorsement by noon tomorrow. Shen Yan laid Dr. Han Mingyuan's card beside it as Bai Ningxue texted to pick him up at nine for Warehouse Four.
 - **Ch. 9:** Chief Cao scoffed at Dr. Han's card as a possible seminar pickup and retreated fast; Shen Yan called Dr. Han, who promised his stamped endorsement and a Provincial TCM Association inquiry on Deputy Director Kong's desk before nine tomorrow. At nine, Bai Ningxue (black trench, dark-emerald short dress, sheer black stockings, pointed black heels) picked up Shen Yan and Old Qiu for South Dock Bonded Warehouse No. 4. Manager Cai tried to pass off a Fujian kelp-brined grafted ginseng and paraffin-resin ambergris while saving the real stock for a Shengzhou buyer. Shen Yan exposed both fakes with a thumbnail sliver and hot tea; Bai Ningxue froze Manager Cai into opening the inner iron safe, securing genuine 90-year iron-skin sea-cliff ginseng and drift-grade gray ambergris. After dropping Old Qiu at Nanqiao, Bai Ningxue's intelligence chief called: Iron-Hand Qin (Qin Wu) cleared East Tollgate in a gray Shengzhou van on Kong Haoran's 2M transfer and is already parked at the mouth of Old Salt Street outside Qinghe Clinic.
+- **Ch. 10:** Bai Ningxue and Shen Yan reached Old Salt Street; Iron-Hand Qin waited at the clinic door. Shen Yan disabled his arms in four or five seconds with finger strikes, named the scarred left lung from his breath-holding, Lu Jian recorded Qin's confession naming Kong Haoran (plus 500k extra for wrecking the clinic), Shen Yan restored his arms and sent him home. Bai Ningxue will send the tape to Master Bai and Director Kong Dechang. Next morning Dr. Han's driver delivered the Association letter; Section Chief Cao withdrew the suspension before the whole market. Hook: Gu Qinghuan reports Director Kong Dechang is breakfasting with Gu Zihao at the Lanwan Hotel.
+- **Ch. 11:** Glue day at Qinghe Clinic (Old Zhou's flounder, Auntie Wu, Ah-Liang buying white-oak charcoal and watching the lane). Night refinement in the courtyard; medallion pulses hard; Gu Qinghuan arrived at 11 with ginger-jujube soup, stayed standing, laid her coat over his shoulders, asked why he refused the blank check. Two Spring-Marrow Pills done near 4 am. Hook: Elder Gu left Cloudpeak in slippers and is coming to the clinic.
+- **Ch. 12:** Elder Gu walked through the market in slippers (stalls bowed). Quarter-pill dissolved + five needles cured his heart stagnation; warm heartbeat, 8h sleep, 3 days porridge. Gu Qinghuan wept at his knee, took Shen Yan's sleeve, told him to call her Gu Qinghuan. Inventory: 1 whole pill + 3 quarters. Hook: three regional distributors terminated Jinhai on Gu Zhengming's seal; Kessler's Asia director landed; Elder Gu: "Then it has begun."
 
 ## Last 500 Words (Exact Handoff Tail)
 
-"My uncle's own bonded vault," she said softly, her poise freezing into pure winter ice. "You have thirty seconds to open the inner iron safe and bring out what you were holding for your outside buyer. At thirty-one seconds, I call the dock guards in and we audit your private ledger line by line."
+smoothed her skirt, but the hem still rode a little high over her knee; beneath it, one stocking had laddered at the ankle where she had knelt. She did not seem to notice. "She put too much sugar on them."
 
-Manager Cai's knees gave out completely. He hit the concrete with a dull thud, scrambled up pale as ash, and all but ran to the recessed steel safe in the corner wall.
+"Yes!" Elder Gu laughed. It was a full sound and it filled the small room.
 
-Twenty seconds later, he laid a plain, unlacquered cedar box on the table with shaking hands.
+Old Zhou was standing in the open door with his hands hanging. The fruit seller stood behind him, and behind the fruit seller half of Old Salt Street, pretending to examine the shingles.
 
-Shen Yan lifted the lid.
+Shen Yan finished writing the porridge instruction on a scrap of paper and pushed it across the counter. "Three days. No exceptions."
 
-Inside lay a single gnarled root no thicker than two thumbs, dark as weathered iron, twisted like a sleeping cliff-pine with crisp natural salt-frost locked deep in its crevices. Beside it rested a walnut-sized lump of dull, porous gray ambergris wrapped in dry hemp paper.
+"Doctor Shen." Gu Qinghuan's voice was very quiet. She had come to stand at the end of the counter, beside him. Her hands were clasped in front of her to keep them still. "I owe you—"
 
-The moment Shen Yan's fingers hovered over the cedar box, the warm-jade medallion beneath his shirt gave a low, unmistakable hum—responding to the dense, clean medicinal essence sealed inside the genuine root.
+"Thirty yuan," he said. "Fuel extra."
 
-"Ninety years," Old Qiu breathed, his eyes shining behind his spectacles. "True outer-island iron-skin cliff ginseng. And drift-grade gray ambergris. I haven't seen a pair like this in fifteen years."
+She looked up. For a moment her face did not know what to do, and then her breath came out in a soft, helpless laugh, and she pressed the back of her fingers to her eyes.
 
-"These are real," Shen Yan said, closing the cedar lid and sliding the box into his canvas bag.
+"I will pay that," she said, and her voice shook. "I will pay that every day for the rest of my life, if you let me."
 
-Bai Ningxue looked down at the trembling warehouse manager. "Stay in this room until my uncle's accountant arrives tonight, Manager Cai. Don't touch your phone."
+He said nothing. But when she reached out and took hold of the sleeve of his shirt, as she might have taken hold of a railing on a moving boat, he did not draw away. Her fingers were cold and trembling and very tight.
+
+"Thank you," she whispered.
+
+"Drink your tea, Miss Gu."
+
+"Gu Qinghuan."
+
+"Drink your tea, Gu Qinghuan."
 
 ---
 
-Fifteen minutes later, the black Audi dropped Old Qiu off near the Nanqiao intersection—still beaming like a man who had just seen a rare antique unearthed—and turned onto the coastal avenue toward Old Salt Street.
+It was nearly nine when the phone on the counter lit.
 
-The rear cabin was quiet, rain-washed streetlights sliding across the leather seats.
+Gu Qinghuan looked at it and the softness fell out of her face. She picked it up, listened for a few seconds, and said, very calmly, "Read me the last two again."
 
-Bai Ningxue sat back, loosening the belt of her wool trench coat slightly, and glanced at the canvas bag resting beside Shen Yan's knee. "How long to refine the pill?"
+Elder Gu set down his sesame cake.
 
-"Tomorrow night," Shen Yan said. "Three hours over charcoal if the weather holds."
+Gu Qinghuan lowered the phone. "That was Lin Yue. Jinhai's three largest regional distributors in the province faxed termination notices to our sales office at seven this morning. Not a phone call. Not a negotiation. All three on the same hour, on identical letterhead." Her eyes lifted. "The cover letters carry the seal of my uncle's office."
 
-"Then my uncle owes you more than a warehouse vault," she said softly, a genuine warmth returning to her eyes.
+"Three distributors," said Shen Yan.
 
-Before Shen Yan could answer, her private phone buzzed sharply against the armrest.
+"Fifty-one percent of our northern sales channels. And the last notice says a *new strategic partner* is preparing to acquire their volume." She swallowed. "Lin Yue says the partner's Asia regional director landed at Haizhou airport an hour ago. A foreign name. Kessler."
 
-Bai Ningxue glanced at the caller ID—her Tidewater intelligence chief—and answered immediately.
+For a moment the front room was very silent, save for the drip from the eave and the rustle of the blanket on the old man's shoulders.
 
-For ten seconds she only listened. Gradually, the relaxed curve of her shoulders straightened, and the soft light vanished from her eyes.
+Then Elder Gu wiped sesame from his fingers with a paper napkin, folded it neatly, and laid it on the saucer.
 
-"Keep two cars watching the mouth of the lane," she said crisply. "Don't engage until I arrive."
-
-She ended the call and turned to Shen Yan in the dim glow of the dashboard.
-
-"Kong Haoran didn't stop at the Health Bureau," Bai Ningxue said, her voice low and razor-clear. "Our highway spotter at East Tollgate flagged a gray Shengzhou van an hour ago. Registered to Qin Wu—Iron-Hand Qin from Shengzhou's underground circuit. Kong Haoran wired two million yuan to his account this afternoon."
-
-Shen Yan's expression did not change. "Where is the van?"
-
-"Already parked at the mouth of Old Salt Street," Bai Ningxue said. "Waiting outside your clinic."
+"Good," said the old man, and his eyes, for the first time in a year, were entirely clear. "Then it has begun."
