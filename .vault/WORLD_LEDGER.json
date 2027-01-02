@@ -2,13 +2,13 @@
   "meta": {
     "working_title": "The Old-City Clinic Heir",
     "setting": "Haizhou (prosperous coastal second-tier Chinese city)",
-    "current_chapter": 15,
+    "current_chapter": 18,
     "active_arc": "Arc 1: Salt Mist and Silver Needles (Ch. 1-20)",
     "home_city_lock_until": 120,
-    "domestic_chapters": 15,
+    "domestic_chapters": 18,
     "overseas_chapters": 0,
     "chapters_since_heroine": 0,
-    "last_glue_scene_chapter": 14,
+    "last_glue_scene_chapter": 18,
     "confrontations_since_glue": 1
   },
   "protagonist": {
@@ -24,10 +24,10 @@
       "Gu Qinghuan's private matte-white phone card + Jinhai analytical lab private extension card (Ch. 8)",
       "Tidewater Pavilion matte-black Gold Room pass (no longer needed per Bai Ningxue Ch. 13)",
       "Dr. Han Mingyuan's personal card (used Ch. 8-9 for Health Bureau counter)",
-      "Remaining cash from Gu Qinghuan + 30-yuan house-call transfer (Ch. 5)",
+      "Remaining cash from Gu Qinghuan + 30-yuan house-call transfer (Ch. 5) + 20 yuan from Granny Chen (Ch. 18)",
       "Late master's refinement tools cleaned and laid out at Qinghe Clinic (brass mortar, clay brazier, porcelain dishes)",
-      "Supporting pill-base herbs from Old Qiu via Ah-Liang (Ch. 8)",
-      "Spring-Marrow Pill: 1 whole + 2 quarters (after Ch. 13)"
+      "Spring-Marrow Pill: 1 whole + 2 quarters (after Ch. 13)",
+      "Notarized 51% controlling-equity private nominee-trust portfolio for Qinglan Pharmaceutical (Ch. 18)"
     ],
     "iceberg_tiers": {
       "layer_0": {
@@ -44,7 +44,8 @@
           "Kong Haoran",
           "Old Qiu (Nanqiao Market)",
           "Section Chief Cao",
-          "Manager Cai"
+          "Manager Cai",
+          "Granny Chen"
         ]
       },
       "layer_1": {
@@ -52,14 +53,15 @@
         "window": "Ch. 1-100",
         "status": "emerging_gradually",
         "known_by": [
-          "Gu Qinghuan (partial — witnessed emergency rescues, Elder Gu's Spring-Marrow cure, Qinglan Granules formula, and Kessler GastriPro flaw exposure)",
-          "Elder Gu Chengde (partial — cured with quarter Spring-Marrow Pill Ch. 12; signed off on 51% nominee trust for Qinglan Pharmaceutical Ch. 15)",
-          "Bai Ningxue (partial — witnessed meridian-sealing tap, Warehouse 4 fake-herb debunk, and Master Bai's quarter-pill healing & kneeling loyalty Ch. 13)",
-          "Dr. Han Mingyuan (partial — witnessed counter-flow 'rising tide' needling; bowed publicly; backed clinic vs Health Bureau)",
-          "Master Bai Zhenhai (partial — quarter Spring-Marrow Pill + 5 needles healed 11-year lung meridian & broke martial bottleneck; knelt in lifelong loyalty Ch. 13)",
-          "Old Qiu (partial — witnessed instant debunk of master-grade Fujian grafted cliff ginseng and paraffin ambergris)",
+          "Gu Qinghuan (partial — witnessed emergency rescues, Elder Gu's Spring-Marrow cure, Qinglan Granules formula, Kessler GastriPro flaw exposure, and Crystal Ballroom clinical diagnosis Ch. 17)",
+          "Elder Gu Chengde (partial — cured with quarter Spring-Marrow Pill Ch. 12; finalized 51% nominee trust for Qinglan Pharmaceutical Ch. 18)",
+          "Bai Ningxue (partial — witnessed meridian-sealing tap, Warehouse 4 fake-herb debunk, Master Bai's quarter-pill healing Ch. 13, and Haizhou Commercial Bank reversal Ch. 16)",
+          "Dr. Han Mingyuan (partial — witnessed counter-flow 'rising tide' needling; bowed publicly; backed clinic vs Health Bureau; fast-tracked Qinglan filing & submitted Kessler bismuth sample to Provincial Drug Admin Ch. 17)",
+          "Master Bai Zhenhai (partial — quarter Spring-Marrow Pill + 5 needles healed 11-year lung meridian & broke martial bottleneck; knelt in lifelong loyalty Ch. 13; pledged 320M Pier 3 warehouse + 200M guarantee Ch. 16)",
+          "Old Qiu (partial — witnessed instant debunk of grafted ginseng & paraffin ambergris; mobilized 50 tons Grade-A herbs on credit Ch. 16-18; Nanqiao dealers calling him 'Little Master Shen')",
           "Old Engineer Song (partial — witnessed >94% bioavailability & 4x faster / 1/12 cost lab assay for Qinglan Granules Ch. 14-15)",
-          "Dr. Henrik Lind (rattled — Shen Yan sniffed out unlisted Stuttgart Batch-4 bismuth masking buffer in Kessler GastriPro Ch. 15)"
+          "Dr. Henrik Lind (panicked/fled — Shen Yan exposed unlisted Batch-4 bismuth masking buffer, confirmed by Dr. Han before press Ch. 17)",
+          "Boss Feng (amazed — Shen Yan read his exact 26-day GastriPro liver-strain symptoms on stage and relieved them in 2 minutes with Qinglan Granules Ch. 17)"
         ]
       },
       "layer_2": {
@@ -103,13 +105,13 @@
       "name": "Gu Qinghuan",
       "age": 26,
       "role": "Local Pillar 1 — Pharmaceutical Heiress",
-      "title": "President, Jinhai Pharmaceutical Group",
+      "title": "President & CEO, Jinhai Pharmaceutical Group / Qinglan Pharmaceutical",
       "domain": "Pharmaceuticals, clinical R&D, herbal supply chains, corporate boardrooms",
       "personality": "Icy, sharp, calculating, fiercely protective of her grandfather Elder Gu Chengde",
-      "status": "agreed_hands_off_chairman_51pct_trust_co_leading_formula_war_ch14_15",
-      "trust_level": 80,
-      "intimacy_stage": "deep_devotion_partner (personally greeted him in Jinhai lobby & suspended Manager Qian Ch. 14; agreed to 51% nominee trust; co-led R&D lab defense Ch. 15)",
-      "last_appearance_chapter": 15
+      "status": "locked_in_ceo_51pct_trust_delivered_unguarded_dinner_invitation_ch18",
+      "trust_level": 90,
+      "intimacy_stage": "unguarded_warmth_personal_dinner_invitation (icy executive mask melted in 22nd-floor lounge after 9-year burden lifted; invited him to her apartment tonight just as Shen Yan Ch. 18)",
+      "last_appearance_chapter": 18
     },
     "bai_ningxue": {
       "name": "Bai Ningxue",
@@ -118,10 +120,10 @@
       "title": "General Manager, Tidewater Pavilion",
       "domain": "Ultra-exclusive tiered private dining (Bronze/Silver/Gold/Diamond rooms), high-society intelligence, VIP security, gray-world arbitration",
       "personality": "Poised, glamorous, observant, razor-witted, quietly generous toward Qingshui Orphanage",
-      "status": "deepening_romantic_tension_north_cliff_rain_ch13",
-      "trust_level": 72,
-      "intimacy_stage": "intimate_warmth (late-night rain & 30-year Pu'er tea at North Cliff Courtyard Ch. 13; brushed his wrist & straightened his collar; invited him to Tidewater anytime without a pass)",
-      "last_appearance_chapter": 13
+      "status": "delivered_pier3_bank_reversal_ch16_alerted_provincial_envoy_ch18",
+      "trust_level": 78,
+      "intimacy_stage": "intimate_warmth (co-executed Haizhou Commercial Bank credit reversal & hotel sound-booth lock Ch. 16; alerted him to Donghai emergency bank auction & provincial envoy Ch. 18)",
+      "last_appearance_chapter": 16
     },
     "pei_zhiyao": {
       "name": "Pei Zhiyao",
@@ -140,29 +142,29 @@
     {
       "id": "gu_boardroom_and_dr_wei",
       "rivals": [
-        "Gu Zihao (cousin)",
-        "Gu Zhengming (uncle)",
-        "Dr. Wei Changqing (Shengzhou celebrity TCM specialist)",
+        "Gu Zihao (cousin — expelled Ch. 18)",
+        "Gu Zhengming (uncle — stripped of Vice Chairman & forced to transfer 12% stake to family trust Ch. 18)",
+        "Dr. Wei Changqing (Shengzhou celebrity TCM specialist — dismissed Ch. 4)",
         "Dr. Fang Bowen (attending physician)",
-        "Zhou Mingyuan (Kessler-Huadong Pharma China VP)",
-        "Dr. Henrik Lind (Kessler-Huadong Asia Clinical Director)"
+        "Zhou Mingyuan (Kessler-Huadong Pharma China VP — fled Crystal Ballroom Ch. 17)",
+        "Dr. Henrik Lind (Kessler-Huadong Asia Clinical Director — exposed for unlisted Batch-4 bismuth buffer & reported to Provincial Drug Admin Ch. 17)"
       ],
       "stage": 3,
-      "current_status": "Stage 3 escalating (Ch. 14-15): Gu Zihao, Zhou Mingyuan & Dr. Lind raided Jinhai's 16th-floor lab; Shen Yan exposed Kessler GastriPro's 14-day rebound acid erosion, 40% liver transaminase spike, and unlisted Batch-4 bismuth masking buffer; Elder Gu walked in upright and threw them out, vowing to chair tomorrow's 9 am shareholder meeting. Counter-strike: Kessler-Huadong signing 3 northern distributors at Haizhou Grand Hotel at 3 pm, while Gu Zhengming & Kong Dechang filed a joint collateral-risk warning freezing Jinhai's 150M RMB Haizhou Commercial Bank credit line.",
-      "resolved": false
+      "current_status": "RESOLVED Ch. 18: At 9 am shareholder meeting, 180M pre-orders & +10% limit-up crushed Gu Zhengming's no-confidence move; notarized espionage/IV-sabotage/bank-collusion dossier forced Gu Zhengming to sign over his 12% equity at book value and retire, while Gu Zihao was permanently expelled. Kessler-Huadong's Asia-Pacific Senior Director arrived from Shanghai in Jinhai's lobby begging for a licensing meeting for Qinglan Granules.",
+      "resolved": true
     },
     {
       "id": "kong_orphanage_landgrab",
       "rivals": [
         "Scarface Mao (Donghai Property enforcer)",
         "Kong Haoran (Young Master of Haizhou second-tier Kong family)",
-        "Director Kong Dechang",
+        "Director Kong Dechang (Donghai Property — 80M construction loan frozen Ch. 16; entered emergency bank auction Ch. 18)",
         "Deputy Director Kong (Old South District Health Bureau) & Section Chief Cao",
-        "Qin Wu / Iron-Hand Qin (Shengzhou underground enforcer hired for 2M RMB)"
+        "Qin Wu / Iron-Hand Qin (Shengzhou underground enforcer)"
       ],
       "stage": 3,
-      "current_status": "Orphanage branch resolved Ch. 13 (Kong Dechang & kneeling Kong Haoran relinquished Sycamore Lane bid & endowed 20M RMB supervised trust to Qingshui Orphanage; Master Bai refused tea & returned personal gifts). HOWEVER, Kong Dechang pivoted into alliance with Gu Zhengming (transferred 3 bonded-logistics leases Ch. 13 & terminated Jinhai's Donghai warehouse storage collateral guarantee Ch. 15, freezing Jinhai's 150M credit line).",
-      "resolved": false
+      "current_status": "Kong family crushed Ch. 16-18 (Pier 3 bonded collateral replaced Donghai; Master Bai voided the 3 transferred leases; Haizhou Commercial Bank froze Donghai's 80M construction loan, pushing Donghai Property into emergency bank auction Ch. 18). NEW HOOK: A wealthy envoy from the provincial capital is flying into Haizhou tonight to buy Donghai's debt and investigate who cured Master Bai's lung.",
+      "resolved": true
     }
   ],
   "network_nodes": {
@@ -182,13 +184,13 @@
       {
         "name": "Ah-Liang (Chen Liang)",
         "role": "Orphanage younger brother & dried-herb market runner",
-        "value": "Low-level medicinal herb sourcing & street intelligence",
+        "value": "Medicinal herb sourcing & street intelligence; coordinated 6 trucks of 50 tons herbs with Old Qiu Ch. 16-18",
         "status": "active"
       },
       {
         "name": "Old Qiu",
         "role": "Veteran wholesale herb dealer, Nanqiao Dried-Goods Market",
-        "value": "Herb-authentication expertise; loyal active ally after South Dock Warehouse 4 debunk (Ch. 9)",
+        "value": "Herb-authentication expertise & wholesale supply channel; rallied 7 Nanqiao dealers to deliver 50 tons Grade-A herbs on 30-day credit Ch. 16-18",
         "status": "loyal_active_node"
       },
       {
@@ -206,8 +208,14 @@
       {
         "name": "Old Engineer Song (Song Weiguo)",
         "role": "Chief Formulation Engineer, Jinhai Pharmaceutical R&D Lab",
-        "value": "Formulation scale-up & expedited traditional-granule registration lead; awed by Qinglan Granules assay (Ch. 14-15)",
+        "value": "Formulation scale-up & expedited traditional-granule registration lead; produced 200 pilot boxes of Qinglan Granules in 2 hours Ch. 16-17",
         "status": "loyal_active_node"
+      },
+      {
+        "name": "Granny Chen",
+        "role": "Elderly Old Salt Street seamstress",
+        "value": "Old-city neighborhood warmth & clinic glue",
+        "status": "active_ch18"
       }
     ],
     "elite_nodes": [
@@ -215,26 +223,38 @@
         "name": "Elder Gu Chengde",
         "role": "Founder & Chairman, Jinhai Pharmaceutical Group",
         "value": "Haizhou corporate elder, pharmaceutical manufacturing & distribution backbone",
-        "status": "cured_quarter_pill_ch12_loyal_active_chairing_board_ch15"
+        "status": "cured_quarter_pill_ch12_loyal_active_cleared_board_ch18"
       },
       {
         "name": "Dr. Han Mingyuan",
-        "role": "Retired Head of Traditional Medicine, Haizhou First Hospital; Provincial TCM Advisory Committee",
-        "value": "Medical-circle credibility and provincial regulatory endorsement; crushed Deputy Director Kong's suspension order (Ch. 10)",
+        "role": "Retired Head of Traditional Medicine, Haizhou First Hospital; Vice Chair, Provincial TCM Advisory Committee",
+        "value": "Medical-circle credibility and provincial regulatory endorsement; pushed expedited Qinglan filing & submitted Kessler unlisted bismuth sample to Provincial Drug Admin Ch. 16-17",
         "status": "active_protective_ally"
       },
       {
         "name": "Master Bai Zhenhai",
         "role": "Haizhou Underground Patriarch & Tidewater Pavilion Backer",
-        "value": "Dock access, bonded warehouses, VIP security, gray-world arbitration, Sycamore Lane permanently protected",
-        "status": "healed_bottleneck_broken_ch13_unshakable_kneeling_loyalty"
+        "value": "Dock access, Pier 3 bonded warehouses (320M collateral), 200M Haizhou Bay Trade Association guarantee, VIP security, gray-world arbitration",
+        "status": "healed_bottleneck_broken_ch13_unshakable_kneeling_loyalty_paid_off_ch16"
+      },
+      {
+        "name": "Branch President Zhao",
+        "role": "Branch President, Haizhou Commercial Bank Main Branch",
+        "value": "Local commercial banking channel; lifted Jinhai freeze, expanded credit to 200M, froze Donghai Property's 80M loan Ch. 16",
+        "status": "respectful_active_contact_ch16"
+      },
+      {
+        "name": "Boss Feng",
+        "role": "Head of Liaodong Pharma Distribution (lead northern distributor)",
+        "value": "Northern China pharmaceutical distribution channel; tore up Kessler contract & wired 50M prepaid deposit for Qinglan Granules Ch. 17-18",
+        "status": "loyal_commercial_partner_ch17"
       }
     ],
     "street_nodes": [
       {
         "name": "Lu Jian",
         "role": "Bai Ningxue's Tidewater intelligence chief",
-        "value": "Street surveillance, recordings, and corporate intel (spotted Kong-Gu Zhengming lease transfer & Kessler hotel booking Ch. 13)",
+        "value": "Street surveillance, recordings, corporate intel, and hotel security coordination (held Crystal Ballroom doors & sound booth Ch. 17)",
         "status": "active"
       }
     ]
@@ -245,15 +265,15 @@
       "valuation_rmb": "120,000,000,000",
       "steward": "Tang Boxun (Old Tang)",
       "public_link_to_protagonist": "none (strictly sealed until Ch. 101+)",
-      "private_handoff_status": "pending"
+      "private_handoff_status": "pending (private whisper scheduled Ch. 20)"
     },
     "active_ventures": [
       {
         "entity": "Qinglan Pharmaceutical (Core Operating Subsidiary of Jinhai Pharmaceutical Group)",
         "ceo": "Gu Qinghuan (sole public President & CEO)",
-        "protagonist_stake": "51% controlling equity via private nominee trust (agreed Ch. 14-15; Elder Gu signing tonight)",
-        "flagship_product_planned": "Qinglan Meridian-Soothing Granules (verified Ch. 14-15: >94% bioavailability, 4x faster than Kessler GastriPro at 3.60 RMB/box = 1/12 cost)",
-        "status": "150M_credit_line_frozen_need_working_capital_and_warehouse_collateral_before_open_ch15"
+        "protagonist_stake": "51% controlling equity via notarized private nominee trust (delivered to Shen Yan Ch. 18)",
+        "flagship_product_planned": "Qinglan Meridian-Soothing Granules (expedited provincial filing cleared Ch. 16; 68 RMB retail vs Kessler 380 RMB; 3.60 RMB/box cost; 4x faster mucosal repair)",
+        "status": "active_booming (200M bank credit line active; 50 tons herbs unloaded at Plant Two; 180M confirmed pre-orders including 50M cleared deposit; Jinhai stock +10% limit-up Ch. 18; Kessler Asia-Pacific Director in lobby seeking licensing)"
       }
     ],
     "future_domains": [
@@ -347,7 +367,7 @@
         "cooldown_chapters": 15
       },
       "Jinhai Pharma Headquarters": {
-        "last_used_chapter": 15,
+        "last_used_chapter": 18,
         "cooldown_chapters": 15
       },
       "Nanqiao Dried-Goods Market": {
@@ -358,8 +378,16 @@
         "last_used_chapter": 9,
         "cooldown_chapters": 15
       },
+      "Haizhou Commercial Bank Main Branch": {
+        "last_used_chapter": 16,
+        "cooldown_chapters": 15
+      },
+      "Haizhou Grand Hotel Crystal Ballroom": {
+        "last_used_chapter": 17,
+        "cooldown_chapters": 15
+      },
       "Qinghe Clinic (home base — glue only, exempt)": {
-        "last_used_chapter": 14,
+        "last_used_chapter": 18,
         "cooldown_chapters": 0
       }
     },
@@ -427,6 +455,18 @@
       "foreign_pharma_unlisted_flaw_exposure": {
         "last_used_chapter": 15,
         "cooldown_chapters": 15
+      },
+      "bank_credit_freeze_warehouse_collateral_reversal": {
+        "last_used_chapter": 16,
+        "cooldown_chapters": 15
+      },
+      "live_press_clinical_product_blindside": {
+        "last_used_chapter": 17,
+        "cooldown_chapters": 15
+      },
+      "shareholder_meeting_limit_up_espionage_takedown": {
+        "last_used_chapter": 18,
+        "cooldown_chapters": 15
       }
     }
   },
@@ -442,6 +482,12 @@
       "role": "Warehouse keeper at South Dock Bonded Warehouse No. 4",
       "status": "caught_faking_herbs_awaiting_bai_audit_ch9",
       "potential": "Neutralized by Bai Ningxue"
+    },
+    {
+      "name": "Manager Gao",
+      "role": "Kong Dechang's chief assistant",
+      "status": "humiliated_at_haizhou_commercial_bank_ch16",
+      "potential": "Neutralized"
     }
   ],
   "reader_preferences": {

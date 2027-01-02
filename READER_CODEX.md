@@ -35,25 +35,32 @@
 * **Zhou Mingyuan** — Vice President of Kessler-Huadong Pharma's China division, working with Gu Zhengming and Gu Zihao to force a fire-sale takeover of Jinhai Pharmaceutical's coastal GMP lines.
 * **Dr. Henrik Lind** — Clinical Director of Kessler-Huadong's Asia R&D Division; visibly rattled when Shen Yan identified an unlisted bismuth masking buffer in Kessler GastriPro from a single sniff.
 * **Director Ma** — Chief Financial Officer of Jinhai Pharmaceutical.
+* **Branch President Zhao** — Branch President of Haizhou Commercial Bank's main branch on Harbor Road; lifted Jinhai's credit freeze, expanded its line to 200 million yuan on Master Bai's Pier Three guarantee, and froze Donghai Property's 80-million-yuan construction loan.
+* **Credit Director Xu** — Corporate Credit Director at Haizhou Commercial Bank who initially tried to turn Shen Yan away before Bai Ningxue and President Zhao intervened.
+* **Manager Gao** — Director Kong Dechang's chief assistant, humiliated at Haizhou Commercial Bank when Donghai Property's construction loan was frozen.
+* **Boss Feng** — Head of Liaodong Pharma Distribution and lead northern distributor; after Shen Yan accurately read his 26-day Kessler GastriPro liver-strain symptoms on stage and Qinglan Granules relieved them in two minutes, he tore up Kessler's contract and wired a 50-million-yuan prepaid deposit to Jinhai.
+* **Granny Chen** — Seventy-year-old seamstress on Old Salt Street whose locked wrist tendon Shen Yan reset for twenty yuan.
 
 ## Locations & Factions
 
 * **Haizhou** — Prosperous coastal city where the story takes place.
 * **Qinghe Clinic (Old Salt Street / Old Wharf Wet Market)** — Shen Yan's cramped, cash-only bone-setting and herbal shop in Haizhou's Old South District.
 * **Qingshui Orphanage (Sycamore Lane)** — Old-city orphanage targeted by Donghai Property's waterfront redevelopment plans, now permanently removed from the redevelopment map and backed by a twenty-million-yuan supervised charity endowment.
-* **Jinhai Pharmaceutical Group (Binhai Avenue)** — Major Haizhou listed pharmaceutical enterprise founded by Elder Gu Chengde and currently led by Gu Qinghuan. Currently spinning off its core production and R&D lines into a new subsidiary (**Qinglan Pharmaceutical**) while facing a 150-million-yuan credit freeze from Haizhou Commercial Bank.
+* **Jinhai Pharmaceutical Group (Binhai Avenue)** — Major Haizhou listed pharmaceutical enterprise founded by Elder Gu Chengde and led by Gu Qinghuan. Spun off its core production and R&D lines into **Qinglan Pharmaceutical** (with Shen Yan holding 51% controlling equity via private nominee trust and Gu Qinghuan as sole public CEO); after securing 180 million yuan in pre-orders and expelling Gu Zhengming and Gu Zihao, its stock jumped straight to +10% limit-up.
 * **Cloudpeak Sanatorium** — High-end private medical facility on Mount Yunding above Haizhou where Elder Gu recovered.
 * **Tidewater Pavilion** — Haizhou's ultra-exclusive tiered private dining establishment on the Lanwan Bay headland: Bronze rooms (ground floor), Silver (second), invitation-only Gold (third), and a single Diamond Room (fourth) reserved for Master Bai. Managed by Bai Ningxue.
 * **North Cliff Courtyard** — Master Bai Zhenhai's private brick-walled harbor residence on the pine-covered headland north of Haizhou Bay.
-* **Nanqiao Dried-Goods Market** — Four-story wholesale dried-goods and herb market near the old railway bridge.
-* **South Dock (Bonded Warehouse No. 4)** — Haizhou's dock district; its bonded warehouses handle rare wild herbs and ambergris arriving by fishing boat under the Bai family's control.
-* **Donghai Property** — Local development firm run by Director Kong Dechang and Kong Haoran.
-* **Kessler-Huadong Pharma** — Foreign-backed pharmaceutical conglomerate attempting to poach Jinhai's northern distributors and acquire its coastal GMP production lines.
+* **Nanqiao Dried-Goods Market** — Four-story wholesale dried-goods and herb market near the old railway bridge; seven veteran dealers led by Old Qiu delivered fifty tons of Grade-A raw herbs on thirty-day credit for Qinglan Pharmaceutical.
+* **South Dock (Bonded Warehouse No. 4 & Pier Three Cold-Chain Warehouse)** — Haizhou's dock district under the Bai family's control; Pier Three (appraised at 320 million yuan) replaced Donghai Property as Jinhai's coastal storage collateral.
+* **Haizhou Commercial Bank (Main Branch, Harbor Road)** — Local commercial bank that lifted Jinhai's freeze, expanded its revolving credit to 200 million yuan, and froze Donghai Property's 80-million-yuan construction loan.
+* **Haizhou Grand Hotel (Crystal Ballroom)** — Luxury venue where Kessler-Huadong's northern distribution signing collapsed on live television after Gu Qinghuan, Shen Yan, and Dr. Han Mingyuan unveiled Qinglan Granules and exposed GastriPro's unlisted bismuth buffer.
+* **Donghai Property** — Local development firm run by Director Kong Dechang and Kong Haoran; entered emergency bank auction after Haizhou Commercial Bank froze its 80-million-yuan construction loan.
+* **Kessler-Huadong Pharma** — Foreign-backed pharmaceutical conglomerate whose attempt to poach Jinhai's northern distributors collapsed at Haizhou Grand Hotel; now under Provincial Drug Administration review, with its Asia-Pacific Senior Director arriving at Jinhai's lobby seeking a licensing meeting for Qinglan Granules.
 
 ## Medicine & Remedies
 
 * **Amber Meridian Powder** — Pale golden-amber herbal powder hand-ground by Shen Yan over a clay brazier; a single pinch paired with three silver needles pulled Elder Gu out of acute cardiac-meridian arrest.
 * **Wild Sea-Cliff Ginseng & Aged Ambergris** — Genuine 90-year outer-island iron-skin sea-cliff ginseng and drift-grade gray ambergris secured by Shen Yan from South Dock Bonded Warehouse No. 4 to refine his healing pill for Elder Gu and Master Bai.
 * **Spring-Marrow Pill** — Amber, longan-sized pill refined overnight by Shen Yan from the 90-year ginseng and ambergris; two were made. One quarter cured Elder Gu's heart stagnation, and a second quarter healed Master Bai's eleven-year shattered lung meridian.
-* **Qinglan Meridian-Soothing Granules** — Low-cost traditional digestive and hepatoprotective granule formula written by Shen Yan from seven common domestic herbs; lab assays confirmed over 94% bioavailability—four times faster than Kessler GastriPro at 3.60 yuan per box (one-twelfth the manufacturing cost).
-* **Kessler GastriPro** — Kessler-Huadong Pharma's imported digestive drug (380 yuan/box); exposed by Shen Yan as causing 14-day rebound acid erosion, liver transaminase spikes, and containing an unlisted bismuth masking buffer.
+* **Qinglan Meridian-Soothing Granules** — Low-cost traditional digestive and hepatoprotective granule formula written by Shen Yan from seven common domestic herbs; expedited provincial filing cleared, retailing at 68 yuan per box (3.60 yuan manufacturing cost) with four times faster mucosal repair than Kessler GastriPro and zero liver-enzyme elevation.
+* **Kessler GastriPro** — Kessler-Huadong Pharma's imported digestive drug (380 yuan/box); exposed by Shen Yan and confirmed by Dr. Han Mingyuan's provincial lab screening as causing 14-day rebound acid erosion, third-week liver transaminase spikes, and containing an unlisted bismuth masking buffer, now submitted to the Provincial Drug Administration for recall review.
