@@ -1,0 +1,1 @@
+- **Reading Ch. 8:** Spotted an AI-cliché phrasing pattern around footwear/flooring (e.g., heels clicking across marble tile). Wants fewer stock AI/thriller clichés overall.

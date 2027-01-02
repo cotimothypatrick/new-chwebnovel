@@ -64,6 +64,7 @@ This repository operates an automated, open-ended Chinese-style urban web novel 
 * **Plain Dialogue & Reaction Beats:** Use simple, unobtrusive web-novel beats that keep the focus on the dialogue (*smiled faintly and said, nodded, frowned slightly, waved a hand, was stunned for a moment, hurried to explain, let out a laugh, thought to himself*).
 * **Smooth Transitions:** Connect beats with clear cause-and-effect (*Hearing this..., Seeing his calm expression..., After a brief pause...*) rather than abrupt dramatic cuts.
 * **Protagonist Voice:** Calm, plain, unhurried, and matter-of-fact—confident enough to speak simply without trying to sound poetic or witty.
+* **Lived-In Grounding (Drafter & Auditor):** Favor plain, lived-in Chinese web-novel phrasing and grounded, varied body and environment details over formulaic AI-generated clichés and theatrical sound-and-flooring beats.
 * **Gold-Standard Voice Anchor (Match this exact rhythm and plainness):**
   > Shen Yan said calmly, "There is one more thing. Qingshui Orphanage on Sycamore Lane—Donghai Property sent people over there with a fake demolition notice. Tell the Kong family to stay away from that piece of land, and never touch it again."
   >
