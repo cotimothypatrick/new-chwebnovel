@@ -29,21 +29,21 @@
 
 "Two choices, Zhengming," Elder Gu said flatly. "Sign this equity transfer deed returning your twelve percent stake to the Gu family trust at book value and retire quietly to the western suburbs. Or refuse, and Lin Yue walks this blue folder across the street to the Economic Crime Investigation Division. With the commercial espionage and intentional medical harm documented here, you and Zihao can spend the next fifteen years in a cell."
 
-Gu Zhengming's legs gave way, and he collapsed back into his chair. Beside him, Gu Zihao stared blankly at the table, his shoulders shaking as all his lifelong arrogance crumbled to dust.
+Gu Zhengming's legs gave way, and he sank back into his chair. Beside him, Gu Zihao stared blankly at the table, his shoulders shaking as all his usual arrogance drained away.
 
-After ten agonizing seconds of silence, Gu Zhengming picked up the pen with a trembling hand and scrawled his signature across the bottom line.
+After ten long seconds, Gu Zhengming picked up the pen with a trembling hand and scrawled his signature across the bottom line.
 
 ---
 
-Half an hour later, inside Gu Qinghuan's quiet twenty-second-floor private lounge, midday sunlight slanted gently through sheer curtains. Gu Qinghuan sat beside Shen Yan on the low cream sofa, sliding a thick, red-ribboned leather portfolio across the glass table.
+Half an hour later, inside Gu Qinghuan's quiet twenty-second-floor private lounge, midday sunlight slanted gently through sheer curtains. Gu Qinghuan sat beside Shen Yan on the low cream sofa and slid a thick, red-ribboned leather portfolio across the glass table.
 
-"Here is the notarized nominee-trust agreement," she said softly, her voice stripped of its boardroom ice. "Fifty-one percent controlling equity in Qinglan Pharmaceutical belongs to you under private trust. Your name will never appear on any public registry, and I will handle every operational detail as public CEO."
+"Here is the notarized nominee-trust agreement," she said softly, none of her usual cool formality left in her voice. "Fifty-one percent controlling equity in Qinglan Pharmaceutical belongs to you under private trust. Your name will never appear on any public registry, and I will handle every operational detail as public CEO."
 
-Shen Yan glanced at the seal, nodded lightly, and tucked the portfolio beside his jacket. "You did the heavy lifting yesterday and today. I only wrote down seven herbs."
+Shen Yan glanced at the seal, nodded lightly, and set the portfolio beside his jacket. "You did the heavy lifting yesterday and today. I only wrote down seven herbs."
 
-Hearing his plain, matter-of-fact reply, Gu Qinghuan let out a soft breath, the rigid composure around her shoulders melting away completely.
+Hearing his plain, matter-of-fact reply, Gu Qinghuan let out a soft breath, the tension around her shoulders easing completely.
 
-She shifted slightly on the sofa, tucking her slender legs neatly to one side beneath her short flared slate-blue skirt, the sheer nude pantyhose catching the soft window light above her silver-buckled black heels resting on the rug. Picking up the porcelain teapot, she poured him a cup of fresh Longjing tea, her fingers trembling just slightly around the handle.
+She shifted slightly on the sofa, tucking her legs neatly to one side as she picked up the porcelain teapot and poured him a cup of fresh Longjing tea, her fingers trembling just slightly around the handle.
 
 "For nine years—since my parents' accident on the coastal expressway—I never once slept through a full night without worrying Jinhai would fall apart on my watch," she said quietly, looking down at the pale-green tea leaves before raising her clear eyes to meet his. "Even when Grandfather was well, my uncle was always waiting in the dark. Today is the first morning in nine years that the weight is actually gone."
 
@@ -53,7 +53,7 @@ She held the warm teacup out toward him, her gaze steady and unexpectedly gentle
 
 Shen Yan looked at her quiet, unguarded expression for a brief moment, then nodded with a faint, warm smile. "Alright. I'll close the clinic at six."
 
-A bright, genuine smile bloomed across Gu Qinghuan's face.
+A bright, genuine smile appeared on Gu Qinghuan's face.
 
 Just as Shen Yan reached to take the cup from her hand, two phones vibrated on the glass table at the exact same second.
 

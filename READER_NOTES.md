@@ -1,1 +1,14 @@
 - **Reading Ch. 8:** Spotted an AI-cliché phrasing pattern around footwear/flooring (e.g., heels clicking across marble tile). Wants fewer stock AI/thriller clichés overall.
+- **Reading Ch. 1–14 (already read — for future-chapter awareness only; do NOT edit Ch. 1–14):**
+  - **Outfit recaps:** Repeated full outfit descriptions across continuous scenes (Ch. 9–10) and multiple times within the same chapter (Ch. 13 Bai Ningxue 3x; Gu Qinghuan multiple times in the Jinhai chapter).
+  - **Footwear & foley:** Avoid heel-click foley beats and defaulting to pointed black heels; rotate pointed, round-toe, and almond-toe heels, plus nude heels with skin-tone/nude sheer stockings where they fit the outfit.
+  - **Voice drift:** Avoid Western noir/thriller drift (clipped fragments, deadpan banter, clever one-liners/callbacks, micro-measured voice beats, melodramatic weather/silence lines, AI cliché props/similes).
+  - **Herb variety:** Overuse of mugwort; draw across varied everyday TCM herbs.
+  - **Wealth realism:** Ultra-wealthy characters shouldn't "mend a crooked heel"—they swap pairs or simply haven't had time to change.
+  - **Character voice & logic gaps (Ch. 9–14):**
+    - Shen Yan sounded blunt/arrogant to Elder Gu (*"no visitors from your second son's house"*) instead of framing restrictions politely as medical advice.
+    - Awkwardly bringing out a second pill in front of Elder Gu just to tease *"The other is somebody else's."*
+    - Unearned modern industrial pharma jargon (*steam-extraction temperature curve, soluble granules, gastric mucosa, liver enzymes*) and Wall Street M&A structuring (*51% controlling stake via private nominee trust, operating subsidiary*) coming from Shen Yan instead of specialists.
+    - Clinic logic gap: if a cheap domestic stomach formula costs <4 yuan/box, clarify he already brews a simple version for old-city clinic regulars rather than leaving a *"why didn't he use this for neighbors?"* hole.
+    - Hierarchy logic gap: Second Chairman Gu moving openly against Gu Qinghuan needs on-page grounding for why Elder Gu's patriarch authority isn't blocking him.
+  - **Pacing observation (Ch. 1–12, impression only, no forced change):** The ex-fiancée thread dropped out of sight during the Gu/Bai arcs.

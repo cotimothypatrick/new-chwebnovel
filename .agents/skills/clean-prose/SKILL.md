@@ -24,14 +24,15 @@ List `chapters/` to confirm the exact zero-padded filenames (`ch_XXXX.md`) and d
 
 ---
 
-## Step 2 — Load Voice Target
+## Step 2 — Load Voice & Story-Logic Target
 
-Read `AGENTS.md`, focusing closely on **Section 5: TRANSLATED WEB-NOVEL VOICE** and its **Gold-Standard Voice Anchor**:
-* **Translator Lens:** Smooth, idiomatic English translation of a popular Chinese urban web novel; prioritize clarity, easy reading, and direct emotional impact over clever literary phrasing.
-* **Sentence Flow:** Complete, natural, conversational sentences; state stakes, money, favors, threats, and social hierarchy plainly and explicitly.
-* **Plain Dialogue & Reaction Beats:** Simple, unobtrusive beats (*smiled faintly and said, nodded, frowned slightly, waved a hand, was stunned for a moment, hurried to explain, let out a laugh, thought to himself*).
-* **Smooth Transitions:** Clear cause-and-effect (*Hearing this..., Seeing his calm expression..., After a brief pause...*) rather than abrupt dramatic cuts.
-* **Protagonist Voice:** Calm, plain, unhurried, and matter-of-fact—confident enough to speak simply without trying to sound poetic or witty.
+Read `AGENTS.md`, focusing closely on **Section 5: TRANSLATED WEB-NOVEL VOICE & STORY-LOGIC CRAFT** and its **Gold-Standard Voice Anchor**:
+* **Voice Target:** Smooth, plain, idiomatic English translation of a popular Chinese urban web novel (*上門龍婿* style)—complete conversational sentences, plain dialogue and reaction beats (*smiled faintly and said, nodded, frowned slightly, waved a hand, was stunned for a moment*), clear cause-and-effect transitions (*Hearing this..., Seeing his calm expression..., After a brief pause...*), explicit stakes and social hierarchy, and an unhurried, matter-of-fact protagonist voice. Smooth out Western thriller cadence, clipped fragments, clever one-liners/callbacks, micro-measured voice beats, AI cliché props/similes, and heel-click foley.
+* **Story-Logic & Continuity Target:**
+  - **Outfit Continuity & Footwear Variety:** Remove repeated full outfit recaps across continuous scenes or within the same scene; keep outfits introduced cleanly once per new scene (or layered in increments) and rotate pointed, round-toe, and almond-toe heels (including nude heels with skin-tone/nude sheer stockings where fitting) as casual, incidental details.
+  - **Competence Boundaries:** Keep Shen Yan speaking in plain, traditional-medicine terms; shift modern industrial, clinical, lab-assay, or corporate/M&A jargon to the specialists around him (Gu Qinghuan, Bai Ningxue, R&D engineers, doctors, lawyers) whenever appropriate.
+  - **Hierarchy, Face & Wealth Realism:** Keep Shen Yan calm and respectful with elders (framing restrictions as polite medical advice), ensure ultra-wealthy characters replace rather than mend damaged wardrobe items, and ensure junior moves against senior/patriarch figures have clear on-page grounding.
+  - **Earned Logic & Herb Variety:** Keep capabilities, remedies, and props grounded in established clinic practice or scene context, and vary everyday TCM herbs instead of defaulting to mugwort.
 
 ---
 
@@ -39,12 +40,12 @@ Read `AGENTS.md`, focusing closely on **Section 5: TRANSLATED WEB-NOVEL VOICE** 
 
 For each target `chapters/ch_XXXX.md` file in order:
 
-1. Read the entire chapter carefully.
-2. Rewrite the prose into the exact plain translated-web-novel voice from `AGENTS.md` (matching the Gold-Standard Voice Anchor's rhythm and plainness).
+1. Read the entire chapter carefully (plus the tail of the prior chapter when checking scene continuity).
+2. Sweep both **voice** and **story-logic/continuity** into the exact plain translated-web-novel standard defined in `AGENTS.md` (matching the Gold-Standard Voice Anchor's rhythm and plainness).
 3. **Strict Preservation Checklist (100% Fidelity):**
    - Preserve 100% of plot events, beats, reveals, and cause-and-effect sequence.
    - Preserve every character name, title, organization, venue, medicine/elixir name, and exact number (prices, quantities, dates, times, percentages, ages).
-   - Preserve all styling and wardrobe details (skirts/dresses, sheer stockings/pantyhose, high heels, outfits) naturally within the cleaned prose.
+   - Preserve natural urban styling and wardrobe presence (skirts/dresses, sheer stockings/pantyhose, high heels) without recapping an already-established outfit across continuous scenes.
    - Preserve all secrets, iceberg gating, and exact chapter ending / inflection point.
    - Preserve `# Chapter N: Title` on the first non-empty line and `---` on its own line for every scene break.
    - Maintain target chapter length (**1,500–2,000 words**) and keep intimate scenes evocative while strictly banning crude anatomical slang.

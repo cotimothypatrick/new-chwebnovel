@@ -39,15 +39,22 @@ Execute this 4-stage pipeline **silently** whenever the user invokes `/next-chap
 
 Draft **one chapter at a time** into `chapters/ch_XXXX.md` (zero-padded 4 digits, e.g., `chapters/ch_0007.md`):
 
-1. **Continuity Handoff:** Feed the exact last ~500 words of Chapter `N-1` (from `.vault/ROLLING_MEMORY.md` for the first chapter of the batch, and directly from the newly written `ch_XXXX.md` for subsequent chapters in the batch) into the drafting context for Chapter `N`.
-2. **Formatting (BookBird):**
+1. **Pre-Draft Logic Gate (Internal Check Before Drafting Each Chapter):**
+   Silently verify all four questions before writing prose:
+   - *Scene continuity:* Does this chapter continue the prior scene? If yes, skip outfit recaps.
+   - *Competence boundary:* Is Shen Yan using any modern industrial, clinical, or corporate/M&A jargon that should come from a specialist instead?
+   - *Power & causality:* If a lower-ranking figure moves against a senior/patriarch, is their reason for believing they can get away with it grounded on-page?
+   - *Earned logic:* Does any new formula, item, or capability fit established lore without creating a *"why didn't he use this earlier?"* gap or an awkward tease?
+2. **Continuity Handoff:** Feed the exact last ~500 words of Chapter `N-1` (from `.vault/ROLLING_MEMORY.md` for the first chapter of the batch, and directly from the newly written `ch_XXXX.md` for subsequent chapters in the batch) into the drafting context for Chapter `N`.
+3. **Formatting (BookBird):**
    - The first non-empty line of each file MUST be `# Chapter [N]: [Title]`.
    - Use `---` on its own line for any scene breaks.
    - Write **1,500–2,000 English words** of clean narrative prose (verify exact word count via `wc -w`).
-3. **Voice & Craft:**
-   - Use the **TRANSLATED WEB-NOVEL VOICE** section in `AGENTS.md` (including the Gold-Standard Voice Anchor) as your primary voice target.
+4. **Voice & Craft:**
+   - Use **Section 5: TRANSLATED WEB-NOVEL VOICE & STORY-LOGIC CRAFT** in `AGENTS.md` (including the Gold-Standard Voice Anchor) as your primary voice and logic target.
    - Write every paragraph as a smooth, plain, idiomatic English translation of a popular Chinese urban web novel: complete, conversational sentences; explicit stakes, money, favors, threats, and social hierarchy; unobtrusive reaction beats (*smiled faintly and said, nodded, frowned slightly, waved a hand, was stunned for a moment*); and clear cause-and-effect transitions (*Hearing this..., Seeing his calm expression..., After a brief pause...*).
-   - Keep the protagonist's voice calm, plain, unhurried, and matter-of-fact—confident enough to speak simply without trying to sound poetic or witty.
+   - Keep Shen Yan's voice calm, plain, unhurried, respectful with elders, and grounded in traditional medicine and plain speech—letting specialists (Gu Qinghuan, Bai Ningxue, R&D teams, lawyers) handle modern industrial, clinical, and corporate/M&A terminology.
+   - Introduce outfits cleanly once per new scene (or in natural increments), rotate pointed, round-toe, and almond-toe heels (including nude heels with skin-tone/nude sheer stockings where fitting) as casual details, and vary everyday TCM herbs instead of defaulting to mugwort.
    - Use clean English titles (`Elder`, `Miss`, `Young Master`, `Master`, `Director`, `Auntie`, `Old [Surname]`) and keep intimate scenes evocative, unhurried, and unmistakable while strictly banning crude anatomical slang.
 
 ---
@@ -58,14 +65,15 @@ After drafting all 3 chapters, audit every chapter silently against `AGENTS.md`:
 
 1. **Word Count Check:** Confirm each chapter is within **1,500–2,000 words** (excluding markdown header). Expand or tighten any chapter outside range.
 2. **Iceberg Integrity Check:** Confirm zero premature reveals of Layer 1 (if unmotivated) or Layer 2 (strictly sealed until Ch. 101+).
-3. **Voice Target & Prose Check:** Compare drafted dialogue, transitions, and narration directly against the **TRANSLATED WEB-NOVEL VOICE** section and Gold-Standard Voice Anchor in `AGENTS.md`. Ensure every paragraph reads smoothly and plainly in complete, conversational translated-web-novel sentences with clear cause-and-effect transitions, unobtrusive dialogue/reaction beats, explicit stakes and social hierarchy, and a calm, matter-of-fact protagonist voice. Also confirm zero crude erotic slang (`dick`, `cock`, `cunt`, `pussy`, `tits`, `fuck`).
-4. **Anti-Clone Scan:** Confirm zero leaked names from existing web novels (`Jinling`, `Emgrand`, `Rejuvenation Pill`, `Tianxiang`, `Antique Street`, `Ye Chen`).
-5. **Structure & Pacing Check:**
+3. **Voice Target & Prose Check:** Compare drafted dialogue, transitions, and narration directly against **Section 5** and the Gold-Standard Voice Anchor in `AGENTS.md`. Ensure every paragraph reads smoothly and plainly in complete, conversational translated-web-novel sentences with clear cause-and-effect transitions, unobtrusive dialogue/reaction beats, explicit stakes and social hierarchy, and a calm, matter-of-fact protagonist voice. Also confirm zero crude erotic slang (`dick`, `cock`, `cunt`, `pussy`, `tits`, `fuck`).
+4. **Story-Logic & Continuity Check:** Verify all four Pre-Draft Logic Gate principles held in the drafted prose—no outfit recaps across continuous scenes, no unearned modern industrial/clinical/M&A jargon in Shen Yan's mouth, respectful elder interactions, realistic wealth details, grounded junior-vs-senior challenges, earned capabilities/props, and varied everyday TCM herbs.
+5. **Anti-Clone Scan:** Confirm zero leaked names from existing web novels (`Jinling`, `Emgrand`, `Rejuvenation Pill`, `Tianxiang`, `Antique Street`, `Ye Chen`).
+6. **Structure & Pacing Check:**
    - Confirm no >3 consecutive chapters without meaningful heroine presence.
    - Confirm sharp inflection-point endings on every chapter (no flat fade-outs).
    - Confirm smooth handoff between consecutive chapters.
-6. **Styling & Gaze Check:** Flag overly sterile or unobserved heroine outfits across multi-chapter stretches (ensure legs, sheer stockings/pantyhose, high heels, and short or flared skirts/dresses appear frequently as natural urban wardrobe details where appropriate), while still catching repetitive phrasing.
-7. **Auto-Rewrite:** If any chapter or scene misses the **TRANSLATED WEB-NOVEL VOICE** target or fails any other check, silently rewrite it in place to match the Gold-Standard Voice Anchor in `AGENTS.md` and re-verify before moving to Stage 4 and committing.
+7. **Styling & Gaze Check:** Ensure legs, sheer stockings/pantyhose, high heels (rotating pointed, round-toe, almond-toe, and nude tones where fitting), and short or flared skirts/dresses appear naturally as everyday urban wardrobe details where appropriate—without repetitive recaps or theatrical heel-click foley.
+8. **Auto-Rewrite:** If any chapter or scene misses the voice, styling, or story-logic targets or fails any other check, silently rewrite it in place to match `AGENTS.md` and re-verify before moving to Stage 4 and committing.
 
 ---
 
